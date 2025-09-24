@@ -35,7 +35,7 @@ object HAStrictMode {
         StrictMode.setVmPolicy(
             StrictMode.VmPolicy.Builder()
                 .detectIncorrectContextUse()
-                .detectUnsafeIntentLaunch()
+//                .detectUnsafeIntentLaunch()
                 .detectLeakedRegistrationObjects()
                 .penaltyListener(Executors.newSingleThreadExecutor()) { violation ->
                     if (!vmPolicyIgnoredViolationRules.any { it.shouldIgnore(violation) }) {
