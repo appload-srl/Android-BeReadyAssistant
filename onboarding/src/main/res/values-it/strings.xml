@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_assistant_branding_icon_content_description">Icona del marchio Be\u00A0Ready\u00A0Assistant</string>
+    <string name="loading_content_description">Caricamento in corso</string>
+    <string name="searching_home_network">Ricerca sulla rete domestica…</string>
+    <string name="server_discovery_no_server_info">Controlla che il tuo server Be\u00A0Ready\u00A0Assistant sia acceso e che tu sia connesso alla stessa rete. Se conosci l\’indirizzo, puoi inserirlo manualmente.</string>
+    <string name="server_discovery_connect">Connetti</string>
+    <string name="welcome_home_assistant_title">Be\u00A0Ready\u00A0Assistant\nApp Companion</string>
+    <string name="welcome_details">Accedi al tuo server Be\u00A0Ready\u00A0Assistant ovunque tu sia con questa app.\n\nBe\u00A0Ready\u00A0Assistant è open source, rispettoso della privacy e funziona localmente a casa tua.</string>
+    <string name="welcome_connect_to_ha">Connetti al mio server Be\u00A0Ready\u00A0Assistant</string>
+    <string name="welcome_learn_more">Scopri di più</string>
+    <string name="name_your_device_title">Come vuoi chiamare questo dispositivo?</string>
+    <string name="name_your_device_content">Questo nome serve per identificare il dispositivo.</string>
+    <string name="name_your_device_save">Salva</string>
+    <string name="manual_server_title">Qual è l\’indirizzo del tuo Be\u00A0Ready\u00A0Assistant?</string>
+    <string name="manual_server_connect">Connetti</string>
+    <string name="manual_server_wrong_url">Indirizzo Be\u00A0Ready\u00A0Assistant non valido</string>
+    <string name="connection_screen_malformed_url">Verifica che l\’indirizzo del tuo Be\u00A0Ready\u00A0Assistant sia corretto</string>
+    <string name="clear_text">Cancella testo</string>
+</resources>

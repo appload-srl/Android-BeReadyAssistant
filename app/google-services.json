@@ -1,63 +1,86 @@
 {
-  "project_info": {
-    "project_number": "project_number",
-    "firebase_url": "firebase_url",
-    "project_id": "project_id",
-    "storage_bucket": "storage_bucket"
-  },
-  "client": [
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android"
-        }
-      },
-      "api_key": [
-        {
-          "current_key": "current_key"
-        }
-      ]
+    "project_info": {
+        "project_number": "740874892855",
+        "project_id": "bereadyassistant",
+        "storage_bucket": "bereadyassistant.firebasestorage.app"
     },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android.debug"
-        }
-      },
-      "api_key": [
+    "client": [
         {
-          "current_key": "current_key"
-        }
-      ]
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android.minimal"
-        }
-      },
-      "api_key": [
+            "client_info": {
+                "mobilesdk_app_id": "1:740874892855:android:c95d5fdba0606cee8f71b2",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.android"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAzJ1Hy8sZ8f9ZWpaI2Nd0dLCX9DflemtM"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
         {
-          "current_key": "current_key"
-        }
-      ]
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android.minimal.debug"
-        }
-      },
-      "api_key": [
+            "client_info": {
+                "mobilesdk_app_id": "1:740874892855:android:115e472c74e304a48f71b2",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.android.debug"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAzJ1Hy8sZ8f9ZWpaI2Nd0dLCX9DflemtM"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
         {
-          "current_key": "current_key"
+            "client_info": {
+                "mobilesdk_app_id": "1:740874892855:android:f9bad66f736b30ea8f71b2",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.android.minimal"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAzJ1Hy8sZ8f9ZWpaI2Nd0dLCX9DflemtM"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:740874892855:android:d6a641575d7ace8e8f71b2",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.android.minimal.debug"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAzJ1Hy8sZ8f9ZWpaI2Nd0dLCX9DflemtM"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
         }
-      ]
-    }
-  ],
-  "configuration_version": "1"
+    ],
+    "configuration_version": "1"
 }
