@@ -1,15 +1,15 @@
-package io.homeassistant.companion.android.util
+package it.bereadysoftware.assistant.android.util
 
 import android.app.AlertDialog
 import android.content.Context
-import io.homeassistant.companion.android.common.data.prefs.NightModeTheme
-import io.homeassistant.companion.android.common.data.prefs.PrefsRepository
-import io.homeassistant.companion.android.testing.unit.MainDispatcherJUnit5Extension
-import io.homeassistant.companion.android.themes.NightModeManager
 import io.mockk.coEvery
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.verify
+import it.bereadysoftware.assistant.android.common.data.prefs.NightModeTheme
+import it.bereadysoftware.assistant.android.common.data.prefs.PrefsRepository
+import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.android.themes.NightModeManager
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.BeforeEach

@@ -1,10 +1,10 @@
-package io.homeassistant.companion.android.onboarding.manualserver
+package it.bereadysoftware.assistant.android.onboarding.manualserver
 
 import android.webkit.URLUtil
 import app.cash.turbine.turbineScope
-import io.homeassistant.companion.android.testing.unit.MainDispatcherJUnit5Extension
 import io.mockk.every
 import io.mockk.mockkStatic
+import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals

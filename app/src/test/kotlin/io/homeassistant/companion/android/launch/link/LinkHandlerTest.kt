@@ -1,10 +1,10 @@
-package io.homeassistant.companion.android.launch.link
+package it.bereadysoftware.assistant.android.launch.link
 
 import androidx.core.net.toUri
-import io.homeassistant.companion.android.common.data.servers.ServerManager
-import io.homeassistant.companion.android.common.util.FailFast
 import io.mockk.coEvery
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.android.common.util.FailFast
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
 import org.junit.Test

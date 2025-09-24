@@ -1,8 +1,8 @@
-package io.homeassistant.companion.android.widgets.todo
+package it.bereadysoftware.assistant.android.widgets.todo
 
-import io.homeassistant.companion.android.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.COMPLETED_STATUS
-import io.homeassistant.companion.android.database.widget.TodoWidgetEntity
-import io.homeassistant.companion.android.database.widget.WidgetBackgroundType
+import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.COMPLETED_STATUS
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.android.database.widget.WidgetBackgroundType
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue

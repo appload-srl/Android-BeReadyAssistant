@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android.common.data.prefs
+package it.bereadysoftware.assistant.android.common.data.prefs
 
-import io.homeassistant.companion.android.common.data.LocalStorage
-import io.homeassistant.companion.android.common.util.GestureAction
-import io.homeassistant.companion.android.common.util.HAGesture
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.common.data.LocalStorage
+import it.bereadysoftware.assistant.android.common.util.GestureAction
+import it.bereadysoftware.assistant.android.common.util.HAGesture
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.BeforeEach

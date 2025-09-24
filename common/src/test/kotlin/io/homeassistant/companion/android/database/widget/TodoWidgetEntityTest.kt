@@ -1,8 +1,8 @@
-package io.homeassistant.companion.android.database.widget
+package it.bereadysoftware.assistant.android.database.widget
 
-import io.homeassistant.companion.android.common.util.kotlinJsonMapper
-import io.homeassistant.companion.android.database.widget.TodoWidgetEntity.LastUpdateData
-import io.homeassistant.companion.android.database.widget.TodoWidgetEntity.TodoItem
+import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity.LastUpdateData
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity.TodoItem
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue

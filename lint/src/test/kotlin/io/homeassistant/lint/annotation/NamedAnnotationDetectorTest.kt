@@ -2,6 +2,7 @@ package io.homeassistant.lint.annotation
 
 import com.android.tools.lint.checks.infrastructure.TestFiles.kotlin
 import com.android.tools.lint.checks.infrastructure.TestLintTask.lint
+import it.bereadysoftware.lint.annotation.NamedAnnotationDetector
 import org.junit.Test
 
 class NamedAnnotationDetectorTest {
@@ -27,7 +28,7 @@ class NamedAnnotationDetectorTest {
 
     private val customQualifierStub = kotlin(
         """
-        package io.homeassistant.companion.android.di.qualifiers
+        package it.bereadysoftware.assistant.android.di.qualifiers
 
         import javax.inject.Qualifier
 
@@ -61,7 +62,7 @@ class NamedAnnotationDetectorTest {
                 namedAnnotationStub,
                 kotlin(
                     """
-                    package io.homeassistant.companion.android.data
+                    package it.bereadysoftware.assistant.android.data
 
                     import javax.inject.Inject
                     import javax.inject.Named
@@ -93,10 +94,10 @@ class NamedAnnotationDetectorTest {
                 customQualifierStub,
                 kotlin(
                     """
-                    package io.homeassistant.companion.android.data
+                    package it.bereadysoftware.assistant.android.data
 
                     import javax.inject.Inject
-                    import io.homeassistant.companion.android.di.qualifiers.MyCustomQualifier
+                    import it.bereadysoftware.assistant.android.di.qualifiers.MyCustomQualifier
 
                     class MyRepository @Inject constructor(
                         @MyCustomQualifier private val serverUrl: String

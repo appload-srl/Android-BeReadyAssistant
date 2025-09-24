@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.compose
+package it.bereadysoftware.assistant.android.compose
 
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteraction

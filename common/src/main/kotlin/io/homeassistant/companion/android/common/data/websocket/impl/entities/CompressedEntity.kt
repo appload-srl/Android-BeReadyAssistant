@@ -1,9 +1,9 @@
 @file:OptIn(ExperimentalSerializationApi::class)
 
-package io.homeassistant.companion.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
 
-import io.homeassistant.companion.android.common.data.integration.Entity
-import io.homeassistant.companion.android.common.util.MapAnySerializer
+import it.bereadysoftware.assistant.android.common.data.integration.Entity
+import it.bereadysoftware.assistant.android.common.util.MapAnySerializer
 import java.time.LocalDateTime
 import java.time.ZoneOffset
 import kotlin.math.round

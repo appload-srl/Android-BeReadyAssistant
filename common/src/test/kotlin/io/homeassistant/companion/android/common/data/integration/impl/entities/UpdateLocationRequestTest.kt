@@ -1,6 +1,6 @@
-package io.homeassistant.companion.android.common.data.integration.impl.entities
+package it.bereadysoftware.assistant.android.common.data.integration.impl.entities
 
-import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 

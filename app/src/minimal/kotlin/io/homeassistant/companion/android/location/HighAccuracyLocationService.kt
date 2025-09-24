@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.location
+package it.bereadysoftware.assistant.android.location
 
 import android.content.Context
 import android.location.Location

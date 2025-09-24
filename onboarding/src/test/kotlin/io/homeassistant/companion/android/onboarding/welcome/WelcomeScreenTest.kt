@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.welcome
+package it.bereadysoftware.assistant.android.onboarding.welcome
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -8,10 +8,10 @@ import androidx.compose.ui.test.performScrollTo
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import io.homeassistant.companion.android.HiltComponentActivity
-import io.homeassistant.companion.android.onboarding.R
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
-import io.homeassistant.companion.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.android.HiltComponentActivity
+import it.bereadysoftware.assistant.android.onboarding.R
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.stringResource
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test

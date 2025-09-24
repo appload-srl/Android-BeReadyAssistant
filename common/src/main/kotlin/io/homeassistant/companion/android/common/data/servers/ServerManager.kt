@@ -1,10 +1,10 @@
-package io.homeassistant.companion.android.common.data.servers
+package it.bereadysoftware.assistant.android.common.data.servers
 
-import io.homeassistant.companion.android.common.data.authentication.AuthenticationRepository
-import io.homeassistant.companion.android.common.data.integration.IntegrationRepository
-import io.homeassistant.companion.android.common.data.websocket.WebSocketRepository
-import io.homeassistant.companion.android.database.server.Server
-import io.homeassistant.companion.android.database.server.ServerType
+import it.bereadysoftware.assistant.android.common.data.authentication.AuthenticationRepository
+import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.android.common.data.websocket.WebSocketRepository
+import it.bereadysoftware.assistant.android.database.server.Server
+import it.bereadysoftware.assistant.android.database.server.ServerType
 import kotlinx.coroutines.flow.StateFlow
 
 interface ServerManager {

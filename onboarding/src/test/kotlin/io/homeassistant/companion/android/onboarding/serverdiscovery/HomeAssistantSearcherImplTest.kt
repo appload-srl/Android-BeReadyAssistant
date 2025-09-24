@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
 
 import android.net.nsd.NsdManager
 import android.net.nsd.NsdServiceInfo
@@ -6,9 +6,6 @@ import android.net.wifi.WifiManager
 import app.cash.turbine.TurbineTestContext
 import app.cash.turbine.test
 import app.cash.turbine.turbineScope
-import io.homeassistant.companion.android.common.data.HomeAssistantVersion
-import io.homeassistant.companion.android.common.util.FailFast
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
 import io.mockk.CapturingSlot
 import io.mockk.Ordering
 import io.mockk.Runs
@@ -17,6 +14,9 @@ import io.mockk.just
 import io.mockk.mockk
 import io.mockk.slot
 import io.mockk.verify
+import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.android.common.util.FailFast
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
 import java.net.URL
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals

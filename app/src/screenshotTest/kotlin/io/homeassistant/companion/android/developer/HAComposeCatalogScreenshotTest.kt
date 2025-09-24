@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android.developer
+package it.bereadysoftware.assistant.android.developer
 
 import android.content.res.Configuration.UI_MODE_NIGHT_YES
 import android.content.res.Configuration.UI_MODE_TYPE_NORMAL
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.android.tools.screenshot.PreviewTest
-import io.homeassistant.companion.android.developer.catalog.HAComposeCatalogScreen
+import it.bereadysoftware.assistant.android.developer.catalog.HAComposeCatalogScreen
 
 class HAComposeCatalogScreenshotTest {
 

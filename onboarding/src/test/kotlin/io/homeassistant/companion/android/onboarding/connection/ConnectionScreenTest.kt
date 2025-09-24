@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.connection
+package it.bereadysoftware.assistant.android.onboarding.connection
 
 import android.webkit.WebViewClient
 import androidx.compose.ui.test.assertIsDisplayed
@@ -8,10 +8,10 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import io.homeassistant.companion.android.HiltComponentActivity
-import io.homeassistant.companion.android.onboarding.R
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
-import io.homeassistant.companion.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.android.HiltComponentActivity
+import it.bereadysoftware.assistant.android.onboarding.R
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.stringResource
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test

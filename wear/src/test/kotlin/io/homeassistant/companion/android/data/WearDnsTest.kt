@@ -1,16 +1,16 @@
 @file:OptIn(ExperimentalTime::class)
 
-package io.homeassistant.companion.android.data
+package it.bereadysoftware.assistant.android.data
 
 import android.content.Context
-import io.homeassistant.companion.android.common.util.WearDataMessages.DnsLookup.CAPABILITY_DNS_VIA_MOBILE
-import io.homeassistant.companion.android.common.util.WearDataMessages.DnsLookup.encodeDNSResult
-import io.homeassistant.companion.android.fakes.FakeCapabilityClient
-import io.homeassistant.companion.android.fakes.FakeClock
-import io.homeassistant.companion.android.fakes.FakeDns
-import io.homeassistant.companion.android.fakes.FakeMessageClient
 import io.mockk.every
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.CAPABILITY_DNS_VIA_MOBILE
+import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.encodeDNSResult
+import it.bereadysoftware.assistant.android.fakes.FakeCapabilityClient
+import it.bereadysoftware.assistant.android.fakes.FakeClock
+import it.bereadysoftware.assistant.android.fakes.FakeDns
+import it.bereadysoftware.assistant.android.fakes.FakeMessageClient
 import java.net.InetAddress
 import java.net.UnknownHostException
 import kotlin.time.Duration.Companion.seconds

@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
 
 import app.cash.turbine.test
-import io.homeassistant.companion.android.common.data.HomeAssistantVersion
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
-import io.homeassistant.companion.android.testing.unit.MainDispatcherJUnit5Extension
 import io.mockk.every
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
 import java.net.URL
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableSharedFlow

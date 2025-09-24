@@ -1,10 +1,10 @@
-package io.homeassistant.companion.android.onboarding.connection
+package it.bereadysoftware.assistant.android.onboarding.connection
 
 import android.webkit.WebViewClient
 import androidx.compose.runtime.Composable
 import com.android.tools.screenshot.PreviewTest
-import io.homeassistant.companion.android.common.compose.theme.HAThemeForPreview
-import io.homeassistant.companion.android.compose.HAPreviews
+import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.android.compose.HAPreviews
 
 class ConnectionScreenshotTest {
 

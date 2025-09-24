@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.fakes
+package it.bereadysoftware.assistant.android.fakes
 
 import com.google.android.gms.wearable.CapabilityInfo
 import com.google.android.gms.wearable.Node

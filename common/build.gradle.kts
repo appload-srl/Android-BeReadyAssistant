@@ -11,7 +11,7 @@ val versionName = project.version.toString()
 val versionCode = System.getenv("VERSION_CODE")?.toIntOrNull() ?: 1
 
 android {
-    namespace = "io.homeassistant.companion.android.common"
+    namespace = "it.bereadysoftware.assistant.android.common"
 
     defaultConfig {
         buildConfigField("String", "PUSH_URL", "\"$homeAssistantAndroidPushUrl\"")

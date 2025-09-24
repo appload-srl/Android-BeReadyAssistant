@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.connection
+package it.bereadysoftware.assistant.android.onboarding.connection
 
 import android.net.Uri
 import android.net.http.SslError
@@ -13,16 +13,16 @@ import android.webkit.WebViewClient.ERROR_PROXY_AUTHENTICATION
 import android.webkit.WebViewClient.ERROR_UNSUPPORTED_AUTH_SCHEME
 import androidx.annotation.StringRes
 import app.cash.turbine.turbineScope
-import io.homeassistant.companion.android.common.R as commonR
-import io.homeassistant.companion.android.common.data.authentication.impl.AuthenticationService
-import io.homeassistant.companion.android.common.data.keychain.KeyChainRepository
-import io.homeassistant.companion.android.onboarding.R
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
-import io.homeassistant.companion.android.testing.unit.MainDispatcherJUnit5Extension
-import io.homeassistant.companion.android.util.TLSWebViewClient
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
+import it.bereadysoftware.assistant.android.common.R as commonR
+import it.bereadysoftware.assistant.android.common.data.authentication.impl.AuthenticationService
+import it.bereadysoftware.assistant.android.common.data.keychain.KeyChainRepository
+import it.bereadysoftware.assistant.android.onboarding.R
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.android.util.TLSWebViewClient
 import java.net.URL
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.advanceUntilIdle

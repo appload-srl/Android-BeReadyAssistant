@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.loading
+package it.bereadysoftware.assistant.android.loading
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -12,10 +12,10 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.unit.dp
-import io.homeassistant.companion.android.common.compose.composable.HALoading
-import io.homeassistant.companion.android.common.compose.theme.HAThemeForPreview
-import io.homeassistant.companion.android.compose.HAPreviews
-import io.homeassistant.companion.android.onboarding.R
+import it.bereadysoftware.assistant.android.common.compose.composable.HALoading
+import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.android.compose.HAPreviews
+import it.bereadysoftware.assistant.android.onboarding.R
 
 private val ICON_SIZE = 64.dp
 

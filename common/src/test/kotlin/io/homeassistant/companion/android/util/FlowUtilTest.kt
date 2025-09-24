@@ -1,7 +1,7 @@
-package io.homeassistant.companion.android.util
+package it.bereadysoftware.assistant.android.util
 
 import app.cash.turbine.test
-import io.homeassistant.companion.android.testing.unit.FakeClock
+import it.bereadysoftware.assistant.android.testing.unit.FakeClock
 import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.ExperimentalTime

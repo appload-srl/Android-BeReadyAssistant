@@ -1,17 +1,17 @@
-package io.homeassistant.companion.android.sensors
+package it.bereadysoftware.assistant.android.sensors
 
 import android.content.Context
-import io.homeassistant.companion.android.common.sensors.SensorManager
-import io.homeassistant.companion.android.database.AppDatabase
-import io.homeassistant.companion.android.database.sensor.Attribute
-import io.homeassistant.companion.android.database.sensor.Sensor
-import io.homeassistant.companion.android.database.sensor.SensorDao
 import io.mockk.coEvery
 import io.mockk.coJustRun
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkObject
 import io.mockk.slot
+import it.bereadysoftware.assistant.android.common.sensors.SensorManager
+import it.bereadysoftware.assistant.android.database.AppDatabase
+import it.bereadysoftware.assistant.android.database.sensor.Attribute
+import it.bereadysoftware.assistant.android.database.sensor.Sensor
+import it.bereadysoftware.assistant.android.database.sensor.SensorDao
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test

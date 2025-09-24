@@ -1,8 +1,8 @@
-package io.homeassistant.companion.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
 
-import io.homeassistant.companion.android.common.util.UnknownJsonContent
-import io.homeassistant.companion.android.common.util.UnknownJsonContentBuilder
-import io.homeassistant.companion.android.common.util.UnknownJsonContentDeserializer
+import it.bereadysoftware.assistant.android.common.util.UnknownJsonContent
+import it.bereadysoftware.assistant.android.common.util.UnknownJsonContentBuilder
+import it.bereadysoftware.assistant.android.common.util.UnknownJsonContentDeserializer
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonElement

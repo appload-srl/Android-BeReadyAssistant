@@ -1,6 +1,6 @@
-package io.homeassistant.companion.android.common.util
+package it.bereadysoftware.assistant.android.common.util
 
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test

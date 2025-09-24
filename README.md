@@ -1,8 +1,8 @@
 # Home Assistant Companion for Android
 
 [![Build Status](https://github.com/home-assistant/android/actions/workflows/onPush.yml/badge.svg)](https://github.com/home-assistant/android/actions/workflows/onPush.yml)  
-[![Play Store](https://img.shields.io/badge/Play%20Store-Download-blue?logo=google-play)](https://play.google.com/store/apps/details?id=io.homeassistant.companion.android)
-[![Play Store Beta](https://img.shields.io/badge/Play%20Store%20Beta-Download-blue?logo=google-play)](https://play.google.com/apps/testing/io.homeassistant.companion.android)
+[![Play Store](https://img.shields.io/badge/Play%20Store-Download-blue?logo=google-play)](https://play.google.com/store/apps/details?id=it.bereadysoftware.assistant.android)
+[![Play Store Beta](https://img.shields.io/badge/Play%20Store%20Beta-Download-blue?logo=google-play)](https://play.google.com/apps/testing/it.bereadysoftware.assistant.android)
 [![Discord](https://img.shields.io/discord/330944238910963714?label=Discord&logo=discord)](https://discord.gg/c5DvZ4e)
 [![Stars](https://img.shields.io/github/stars/home-assistant/android?style=social)](https://github.com/home-assistant/android/stargazers)
 
@@ -19,8 +19,8 @@ Welcome to the **Home Assistant Companion for Android**! This is the official An
 
 ## Get the app
 
-- **[Download from the Play Store](https://play.google.com/store/apps/details?id=io.homeassistant.companion.android)**  
-  Join the [Play Store Beta](https://play.google.com/apps/testing/io.homeassistant.companion.android) to test new features early.
+- **[Download from the Play Store](https://play.google.com/store/apps/details?id=it.bereadysoftware.assistant.android)**  
+  Join the [Play Store Beta](https://play.google.com/apps/testing/it.bereadysoftware.assistant.android) to test new features early.
 - **Other Stores**: The app is also available in other app stores.
 
 ## Documentation

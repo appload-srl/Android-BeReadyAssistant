@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.widgets
+package it.bereadysoftware.assistant.android.widgets
 
 import android.appwidget.AppWidgetManager
 import android.content.Context
@@ -7,13 +7,6 @@ import androidx.glance.GlanceId
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.updateAll
-import io.homeassistant.companion.android.common.data.integration.Entity
-import io.homeassistant.companion.android.common.data.integration.IntegrationRepository
-import io.homeassistant.companion.android.common.data.servers.ServerManager
-import io.homeassistant.companion.android.common.util.FailFast
-import io.homeassistant.companion.android.database.widget.TodoWidgetDao
-import io.homeassistant.companion.android.database.widget.TodoWidgetEntity
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
 import io.mockk.Called
 import io.mockk.coEvery
 import io.mockk.coJustRun
@@ -22,6 +15,13 @@ import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
 import io.mockk.verify
+import it.bereadysoftware.assistant.android.common.data.integration.Entity
+import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.android.common.util.FailFast
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetDao
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.channels.ProducerScope

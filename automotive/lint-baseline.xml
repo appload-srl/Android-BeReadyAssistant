@@ -91,7 +91,7 @@
 
     <issue
         id="MissingClass"
-        message="Class referenced in the manifest, `io.homeassistant.companion.android.notifications.NotificationDeleteReceiver`, was not found in the project or the libraries"
+        message="Class referenced in the manifest, `it.bereadysoftware.assistant.android.notifications.NotificationDeleteReceiver`, was not found in the project or the libraries"
         errorLine1="            android:name=&quot;.notifications.NotificationDeleteReceiver&quot;"
         errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location

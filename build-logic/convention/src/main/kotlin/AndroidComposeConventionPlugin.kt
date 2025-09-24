@@ -1,7 +1,7 @@
 
 import com.android.compose.screenshot.gradle.ScreenshotTestOptions
-import io.homeassistant.companion.android.androidConfig
-import io.homeassistant.companion.android.getPluginId
+import it.bereadysoftware.assistant.android.androidConfig
+import it.bereadysoftware.assistant.android.getPluginId
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.apply

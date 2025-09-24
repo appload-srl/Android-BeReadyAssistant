@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android
+package it.bereadysoftware.assistant.android
 
 import android.content.Context
 

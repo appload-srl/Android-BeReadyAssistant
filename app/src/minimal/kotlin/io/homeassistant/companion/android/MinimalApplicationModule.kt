@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android
+package it.bereadysoftware.assistant.android
 
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
-import io.homeassistant.companion.android.common.util.MessagingToken
-import io.homeassistant.companion.android.common.util.MessagingTokenProvider
+import it.bereadysoftware.assistant.android.common.util.MessagingToken
+import it.bereadysoftware.assistant.android.common.util.MessagingTokenProvider
 import javax.inject.Singleton
 
 @Module

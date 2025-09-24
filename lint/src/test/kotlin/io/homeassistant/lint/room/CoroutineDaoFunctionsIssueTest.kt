@@ -2,6 +2,7 @@ package io.homeassistant.lint.room
 
 import com.android.tools.lint.checks.infrastructure.TestFiles.kotlin
 import com.android.tools.lint.checks.infrastructure.TestLintTask.lint
+import it.bereadysoftware.lint.room.CoroutineDaoFunctionsIssue
 import org.junit.Test
 
 class CoroutineDaoFunctionsIssueTest {

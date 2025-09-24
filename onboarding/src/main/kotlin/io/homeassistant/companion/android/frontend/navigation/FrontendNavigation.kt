@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android.frontend.navigation
+package it.bereadysoftware.assistant.android.frontend.navigation
 
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.compose.composable
-import io.homeassistant.companion.android.HAStartDestinationRoute
-import io.homeassistant.companion.android.frontend.FrontendScreen
+import it.bereadysoftware.assistant.android.HAStartDestinationRoute
+import it.bereadysoftware.assistant.android.frontend.FrontendScreen
 import kotlinx.serialization.Serializable
 
 @Serializable

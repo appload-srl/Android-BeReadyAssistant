@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android.onboarding.serverdiscovery.navigation
+package it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation
 
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.compose.composable
-import io.homeassistant.companion.android.onboarding.serverdiscovery.ServerDiscoveryScreen
+import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.ServerDiscoveryScreen
 import java.net.URL
 import kotlinx.serialization.Serializable
 

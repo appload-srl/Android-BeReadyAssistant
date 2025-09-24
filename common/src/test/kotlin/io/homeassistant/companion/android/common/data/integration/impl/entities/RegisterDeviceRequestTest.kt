@@ -1,9 +1,9 @@
-package io.homeassistant.companion.android.common.data.integration.impl.entities
+package it.bereadysoftware.assistant.android.common.data.integration.impl.entities
 
-import io.homeassistant.companion.android.common.util.AppVersion
-import io.homeassistant.companion.android.common.util.MessagingToken
-import io.homeassistant.companion.android.common.util.kotlinJsonMapper
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.common.util.AppVersion
+import it.bereadysoftware.assistant.android.common.util.MessagingToken
+import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test

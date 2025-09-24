@@ -1,19 +1,19 @@
-package io.homeassistant.companion.android.widgets.todo
+package it.bereadysoftware.assistant.android.widgets.todo
 
 import app.cash.turbine.TurbineTestContext
 import app.cash.turbine.test
-import io.homeassistant.companion.android.common.data.integration.Entity
-import io.homeassistant.companion.android.common.data.integration.IntegrationRepository
-import io.homeassistant.companion.android.common.data.servers.ServerManager
-import io.homeassistant.companion.android.common.data.websocket.WebSocketRepository
-import io.homeassistant.companion.android.common.data.websocket.impl.entities.GetTodosResponse
-import io.homeassistant.companion.android.database.widget.TodoWidgetDao
-import io.homeassistant.companion.android.database.widget.TodoWidgetEntity
 import io.mockk.coEvery
 import io.mockk.coJustAwait
 import io.mockk.coJustRun
 import io.mockk.coVerify
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.common.data.integration.Entity
+import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.android.common.data.websocket.WebSocketRepository
+import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.GetTodosResponse
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetDao
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
 import kotlinx.coroutines.channels.ProducerScope
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.delay

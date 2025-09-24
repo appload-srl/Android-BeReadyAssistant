@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android
+package it.bereadysoftware.assistant.android
 
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import io.homeassistant.companion.android.common.data.integration.PushWebsocketSupport
-import io.homeassistant.companion.android.common.util.AppVersionProvider
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.common.data.integration.PushWebsocketSupport
+import it.bereadysoftware.assistant.android.common.util.AppVersionProvider
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
 import javax.inject.Inject
 import org.junit.Before
 import org.junit.Rule

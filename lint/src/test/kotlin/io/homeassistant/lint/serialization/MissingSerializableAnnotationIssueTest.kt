@@ -2,6 +2,7 @@ package io.homeassistant.lint.serialization
 
 import com.android.tools.lint.checks.infrastructure.LintDetectorTest.kotlin
 import com.android.tools.lint.checks.infrastructure.TestLintTask.lint
+import it.bereadysoftware.lint.serialization.MissingSerializableAnnotationIssue
 import org.junit.Test
 
 class MissingSerializableAnnotationIssueTest {
@@ -45,7 +46,7 @@ class MissingSerializableAnnotationIssueTest {
 
     private val kotlinJsonMapperStub = kotlin(
         """
-        package io.homeassistant.companion.android.common.util
+        package it.bereadysoftware.assistant.android.common.util
         import kotlinx.serialization.json.Json
 
         val kotlinJsonMapper = Json {}
@@ -93,7 +94,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.Serializable
 
                 @Serializable
@@ -151,7 +152,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper                
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper                
 
                 class Home
                 fun main() {
@@ -181,7 +182,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper                
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper                
                 import kotlinx.serialization.Serializable
 
                 @Serializable
@@ -216,7 +217,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.json.SerializationStrategy
                 
                 class Home
@@ -247,7 +248,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.json.SerializationStrategy
                 
                 class Home
@@ -278,7 +279,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.json.SerializationStrategy
                 import java.util.List
                 
@@ -310,8 +311,8 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
-                import io.homeassistant.companion.android.common.util.MapAnySerializer
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.MapAnySerializer
                 import kotlinx.serialization.json.SerializationStrategy
                 import java.util.List
                 
@@ -372,7 +373,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.Serializable
 
                 @Serializable
@@ -430,7 +431,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper                
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper                
                 import kotlinx.serialization.Serializable
 
                 @Serializable
@@ -465,7 +466,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper                
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper                
                 import kotlinx.serialization.Serializable
 
                 @Serializable
@@ -500,7 +501,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.json.SerializationStrategy
                 
                 class Home
@@ -531,7 +532,7 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
                 import kotlinx.serialization.json.SerializationStrategy
                 import java.util.List
                 
@@ -563,8 +564,8 @@ class MissingSerializableAnnotationIssueTest {
                 kotlin(
                     """
                 package io.homeassistant
-                import io.homeassistant.companion.android.common.util.kotlinJsonMapper
-                import io.homeassistant.companion.android.common.util.MapAnySerializer
+                import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
+                import it.bereadysoftware.assistant.android.common.util.MapAnySerializer
                 import kotlinx.serialization.json.SerializationStrategy
                 import java.util.List
                 

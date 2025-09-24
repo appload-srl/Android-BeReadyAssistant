@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android
+package it.bereadysoftware.assistant.android
 
 import android.content.Context
 import androidx.work.WorkManager
@@ -7,11 +7,11 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import io.homeassistant.companion.android.common.data.integration.PushWebsocketSupport
-import io.homeassistant.companion.android.common.util.AppVersion
-import io.homeassistant.companion.android.common.util.AppVersionProvider
-import io.homeassistant.companion.android.common.util.MessagingToken
-import io.homeassistant.companion.android.common.util.MessagingTokenProvider
+import it.bereadysoftware.assistant.android.common.data.integration.PushWebsocketSupport
+import it.bereadysoftware.assistant.android.common.util.AppVersion
+import it.bereadysoftware.assistant.android.common.util.AppVersionProvider
+import it.bereadysoftware.assistant.android.common.util.MessagingToken
+import it.bereadysoftware.assistant.android.common.util.MessagingTokenProvider
 import javax.inject.Singleton
 
 @Module

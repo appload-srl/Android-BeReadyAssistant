@@ -1,6 +1,6 @@
-package io.homeassistant.companion.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
 
-import io.homeassistant.companion.android.common.data.integration.Entity
+import it.bereadysoftware.assistant.android.common.data.integration.Entity
 import kotlinx.serialization.Serializable
 
 @Serializable

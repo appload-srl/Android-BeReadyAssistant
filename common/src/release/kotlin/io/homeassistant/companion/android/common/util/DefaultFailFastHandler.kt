@@ -1,3 +1,3 @@
-package io.homeassistant.companion.android.common.util
+package it.bereadysoftware.assistant.android.common.util
 
 val DefaultFailFastHandler = LogOnlyFailFastHandler

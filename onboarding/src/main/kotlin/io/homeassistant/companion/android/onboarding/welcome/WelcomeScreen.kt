@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.welcome
+package it.bereadysoftware.assistant.android.onboarding.welcome
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -22,14 +22,14 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.unit.dp
-import io.homeassistant.companion.android.common.compose.composable.HAAccentButton
-import io.homeassistant.companion.android.common.compose.composable.HAPlainButton
-import io.homeassistant.companion.android.common.compose.theme.HASpacing
-import io.homeassistant.companion.android.common.compose.theme.HATextStyle
-import io.homeassistant.companion.android.common.compose.theme.HAThemeForPreview
-import io.homeassistant.companion.android.common.compose.theme.MaxButtonWidth
-import io.homeassistant.companion.android.compose.HAPreviews
-import io.homeassistant.companion.android.onboarding.R
+import it.bereadysoftware.assistant.android.common.compose.composable.HAAccentButton
+import it.bereadysoftware.assistant.android.common.compose.composable.HAPlainButton
+import it.bereadysoftware.assistant.android.common.compose.theme.HASpacing
+import it.bereadysoftware.assistant.android.common.compose.theme.HATextStyle
+import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.android.common.compose.theme.MaxButtonWidth
+import it.bereadysoftware.assistant.android.compose.HAPreviews
+import it.bereadysoftware.assistant.android.onboarding.R
 
 private val ICON_SIZE = 120.dp
 private val MaxTextWidth = MaxButtonWidth

@@ -1,11 +1,11 @@
-package io.homeassistant.companion.android.widgets.todo
+package it.bereadysoftware.assistant.android.widgets.todo
 
 import android.content.Context
-import io.homeassistant.companion.android.database.widget.TodoWidgetDao
-import io.homeassistant.companion.android.database.widget.TodoWidgetEntity
-import io.homeassistant.companion.android.widgets.EntitiesPerServer
 import io.mockk.coEvery
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetDao
+import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.android.widgets.EntitiesPerServer
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test

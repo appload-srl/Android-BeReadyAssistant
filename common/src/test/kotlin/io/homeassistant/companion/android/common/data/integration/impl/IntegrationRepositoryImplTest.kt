@@ -1,13 +1,13 @@
-package io.homeassistant.companion.android.common.data.integration.impl
+package it.bereadysoftware.assistant.android.common.data.integration.impl
 
-import io.homeassistant.companion.android.common.data.LocalStorage
-import io.homeassistant.companion.android.common.data.integration.IntegrationRepository
-import io.homeassistant.companion.android.common.data.servers.ServerManager
-import io.homeassistant.companion.android.database.server.Server
-import io.homeassistant.companion.android.database.server.ServerConnectionInfo
 import io.mockk.coEvery
 import io.mockk.every
 import io.mockk.mockk
+import it.bereadysoftware.assistant.android.common.data.LocalStorage
+import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.android.database.server.Server
+import it.bereadysoftware.assistant.android.database.server.ServerConnectionInfo
 import java.net.URL
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.json.JsonArray

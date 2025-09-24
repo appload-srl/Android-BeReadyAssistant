@@ -6,10 +6,10 @@ plugins {
 }
 
 android {
-    namespace = "io.homeassistant.companion.android.onboarding"
+    namespace = "it.bereadysoftware.assistant.android.onboarding"
 
     defaultConfig {
-        testInstrumentationRunner = "io.homeassistant.companion.android.CustomTestRunner"
+        testInstrumentationRunner = "it.bereadysoftware.assistant.android.CustomTestRunner"
     }
     testOptions {
         // This is needed otherwise we are not able to run instrumentation test in :onboarding

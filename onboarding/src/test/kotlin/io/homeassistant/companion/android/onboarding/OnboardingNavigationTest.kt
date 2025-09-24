@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding
+package it.bereadysoftware.assistant.android.onboarding
 
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.test.ExperimentalTestApi
@@ -23,29 +23,29 @@ import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
 import dagger.hilt.android.testing.UninstallModules
-import io.homeassistant.companion.android.HiltComponentActivity
-import io.homeassistant.companion.android.common.R as commonR
-import io.homeassistant.companion.android.common.data.HomeAssistantVersion
-import io.homeassistant.companion.android.compose.navigateToUri
-import io.homeassistant.companion.android.onboarding.connection.CONNECTION_SCREEN_TAG
-import io.homeassistant.companion.android.onboarding.connection.ConnectionNavigationEvent
-import io.homeassistant.companion.android.onboarding.connection.ConnectionViewModel
-import io.homeassistant.companion.android.onboarding.manualserver.navigation.ManualServerRoute
-import io.homeassistant.companion.android.onboarding.nameyourdevice.navigation.NameYourDeviceRoute
-import io.homeassistant.companion.android.onboarding.serverdiscovery.HomeAssistantInstance
-import io.homeassistant.companion.android.onboarding.serverdiscovery.HomeAssistantSearcher
-import io.homeassistant.companion.android.onboarding.serverdiscovery.ServerDiscoveryModule
-import io.homeassistant.companion.android.onboarding.serverdiscovery.navigation.ServerDiscoveryRoute
-import io.homeassistant.companion.android.onboarding.serverdiscovery.navigation.navigateToServerDiscovery
-import io.homeassistant.companion.android.onboarding.welcome.navigation.WelcomeRoute
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
-import io.homeassistant.companion.android.testing.unit.stringResource
 import io.mockk.Runs
 import io.mockk.every
 import io.mockk.just
 import io.mockk.mockk
 import io.mockk.mockkStatic
 import io.mockk.verify
+import it.bereadysoftware.assistant.android.HiltComponentActivity
+import it.bereadysoftware.assistant.android.common.R as commonR
+import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.android.compose.navigateToUri
+import it.bereadysoftware.assistant.android.onboarding.connection.CONNECTION_SCREEN_TAG
+import it.bereadysoftware.assistant.android.onboarding.connection.ConnectionNavigationEvent
+import it.bereadysoftware.assistant.android.onboarding.connection.ConnectionViewModel
+import it.bereadysoftware.assistant.android.onboarding.manualserver.navigation.ManualServerRoute
+import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation.NameYourDeviceRoute
+import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.HomeAssistantInstance
+import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.HomeAssistantSearcher
+import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.ServerDiscoveryModule
+import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation.ServerDiscoveryRoute
+import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation.navigateToServerDiscovery
+import it.bereadysoftware.assistant.android.onboarding.welcome.navigation.WelcomeRoute
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.stringResource
 import java.net.URL
 import junit.framework.TestCase.assertTrue
 import kotlinx.coroutines.channels.Channel

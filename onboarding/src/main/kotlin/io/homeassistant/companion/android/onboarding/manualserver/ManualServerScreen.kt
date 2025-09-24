@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.manualserver
+package it.bereadysoftware.assistant.android.onboarding.manualserver
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -32,15 +32,15 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import io.homeassistant.companion.android.common.compose.composable.HAAccentButton
-import io.homeassistant.companion.android.common.compose.composable.HATextField
-import io.homeassistant.companion.android.common.compose.theme.HASpacing
-import io.homeassistant.companion.android.common.compose.theme.HATextStyle
-import io.homeassistant.companion.android.common.compose.theme.HAThemeForPreview
-import io.homeassistant.companion.android.common.compose.theme.LocalHAColorScheme
-import io.homeassistant.companion.android.compose.HAPreviews
-import io.homeassistant.companion.android.compose.composable.HATopBar
-import io.homeassistant.companion.android.onboarding.R
+import it.bereadysoftware.assistant.android.common.compose.composable.HAAccentButton
+import it.bereadysoftware.assistant.android.common.compose.composable.HATextField
+import it.bereadysoftware.assistant.android.common.compose.theme.HASpacing
+import it.bereadysoftware.assistant.android.common.compose.theme.HATextStyle
+import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.android.common.compose.theme.LocalHAColorScheme
+import it.bereadysoftware.assistant.android.compose.HAPreviews
+import it.bereadysoftware.assistant.android.compose.composable.HATopBar
+import it.bereadysoftware.assistant.android.onboarding.R
 import java.net.URL
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay

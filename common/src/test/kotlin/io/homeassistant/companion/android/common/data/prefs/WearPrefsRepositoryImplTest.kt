@@ -1,14 +1,14 @@
-package io.homeassistant.companion.android.common.data.prefs
+package it.bereadysoftware.assistant.android.common.data.prefs
 
-import io.homeassistant.companion.android.common.data.LocalStorage
-import io.homeassistant.companion.android.common.data.prefs.WearPrefsRepositoryImpl.Companion.MIGRATION_PREF
-import io.homeassistant.companion.android.common.data.prefs.WearPrefsRepositoryImpl.Companion.MIGRATION_VERSION
-import io.homeassistant.companion.android.common.data.prefs.WearPrefsRepositoryImpl.Companion.PREF_TILE_TEMPLATES
-import io.homeassistant.companion.android.common.data.prefs.impl.entities.TemplateTileConfig
 import io.mockk.coEvery
 import io.mockk.coJustRun
 import io.mockk.mockk
 import io.mockk.slot
+import it.bereadysoftware.assistant.android.common.data.LocalStorage
+import it.bereadysoftware.assistant.android.common.data.prefs.WearPrefsRepositoryImpl.Companion.MIGRATION_PREF
+import it.bereadysoftware.assistant.android.common.data.prefs.WearPrefsRepositoryImpl.Companion.MIGRATION_VERSION
+import it.bereadysoftware.assistant.android.common.data.prefs.WearPrefsRepositoryImpl.Companion.PREF_TILE_TEMPLATES
+import it.bereadysoftware.assistant.android.common.data.prefs.impl.entities.TemplateTileConfig
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test

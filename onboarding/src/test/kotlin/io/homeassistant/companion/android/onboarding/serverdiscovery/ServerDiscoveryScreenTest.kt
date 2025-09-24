@@ -1,4 +1,4 @@
-package io.homeassistant.companion.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
@@ -11,13 +11,13 @@ import androidx.compose.ui.test.performScrollTo
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import io.homeassistant.companion.android.HiltComponentActivity
-import io.homeassistant.companion.android.common.R as commonR
-import io.homeassistant.companion.android.common.data.HomeAssistantVersion
-import io.homeassistant.companion.android.compose.assertAlpha
-import io.homeassistant.companion.android.onboarding.R
-import io.homeassistant.companion.android.testing.unit.ConsoleLogTree
-import io.homeassistant.companion.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.android.HiltComponentActivity
+import it.bereadysoftware.assistant.android.common.R as commonR
+import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.android.compose.assertAlpha
+import it.bereadysoftware.assistant.android.onboarding.R
+import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.android.testing.unit.stringResource
 import java.net.URL
 import org.junit.Before
 import org.junit.Rule

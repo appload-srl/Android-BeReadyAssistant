@@ -1,9 +1,8 @@
-package io.homeassistant.companion.android.common.data.network
+package it.bereadysoftware.assistant.android.common.data.network
 
 import android.net.ConnectivityManager
 import android.net.Network
 import android.net.NetworkRequest
-import io.homeassistant.companion.android.database.server.ServerConnectionInfo
 import io.mockk.CapturingSlot
 import io.mockk.Runs
 import io.mockk.every
@@ -11,6 +10,7 @@ import io.mockk.just
 import io.mockk.mockk
 import io.mockk.slot
 import io.mockk.verify
+import it.bereadysoftware.assistant.android.database.server.ServerConnectionInfo
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.first
