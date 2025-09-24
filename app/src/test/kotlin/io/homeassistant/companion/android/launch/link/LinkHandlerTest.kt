@@ -1,10 +1,12 @@
-package it.bereadysoftware.assistant.android.launch.link
+package it.bereadysoftware.assistantlaunch.link
 
 import androidx.core.net.toUri
 import io.mockk.coEvery
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.util.FailFast
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.util.FailFast
+import it.bereadysoftware.assistant.launch.link.LinkDestination
+import it.bereadysoftware.assistant.launch.link.LinkHandlerImpl
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
 import org.junit.Test

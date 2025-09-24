@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.frontend
+package it.bereadysoftware.assistantfrontend
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
-import it.bereadysoftware.assistant.android.compose.HAPreviews
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.compose.HAPreviews
 
 class FrontendScreenshotTest {
     @PreviewTest
@@ -12,7 +12,7 @@ class FrontendScreenshotTest {
     @Composable
     fun `FrontendScreen`() {
         HAThemeForPreview {
-            FrontendScreen(modifier = Modifier)
+            it.bereadysoftware.assistant.frontend.FrontendScreen(modifier = Modifier)
         }
     }
 }

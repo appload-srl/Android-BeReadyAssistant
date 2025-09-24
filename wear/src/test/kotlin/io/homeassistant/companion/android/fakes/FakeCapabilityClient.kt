@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.fakes
+package it.bereadysoftware.assistantfakes
 
 import android.content.Context
 import android.net.Uri

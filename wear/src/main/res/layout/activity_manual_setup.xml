@@ -60,7 +60,7 @@
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 
-        <it.bereadysoftware.assistant.android.util.LoadingView
+        <it.bereadysoftware.assistant.util.LoadingView
             android:id="@+id/loading_view"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

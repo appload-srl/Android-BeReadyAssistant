@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.widgets.todo
+package it.bereadysoftware.assistantwidgets.todo
 
 import androidx.glance.GlanceId
 import androidx.glance.action.actionParametersOf
@@ -10,12 +10,15 @@ import io.mockk.every
 import io.mockk.mockk
 import io.mockk.spyk
 import io.mockk.verify
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.data.websocket.WebSocketRepository
-import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.COMPLETED_STATUS
-import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.NEEDS_ACTION_STATUS
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetDao
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.data.websocket.WebSocketRepository
+import it.bereadysoftware.assistant.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.COMPLETED_STATUS
+import it.bereadysoftware.assistant.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.NEEDS_ACTION_STATUS
+import it.bereadysoftware.assistant.database.widget.TodoWidgetDao
+import it.bereadysoftware.assistant.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.widgets.todo.TOGGLE_KEY
+import it.bereadysoftware.assistant.widgets.todo.TodoItemState
+import it.bereadysoftware.assistant.widgets.todo.ToggleTodoAction
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test

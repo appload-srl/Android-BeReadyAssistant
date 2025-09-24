@@ -1,12 +1,12 @@
-package it.bereadysoftware.assistant.android.common.data.prefs
+package it.bereadysoftware.assistant.common.data.prefs
 
 import androidx.annotation.VisibleForTesting
-import it.bereadysoftware.assistant.android.common.data.LocalStorage
-import it.bereadysoftware.assistant.android.common.data.integration.ControlsAuthRequiredSetting
-import it.bereadysoftware.assistant.android.common.util.GestureAction
-import it.bereadysoftware.assistant.android.common.util.HAGesture
-import it.bereadysoftware.assistant.android.di.qualifiers.NamedIntegrationStorage
-import it.bereadysoftware.assistant.android.di.qualifiers.NamedThemesStorage
+import it.bereadysoftware.assistant.common.data.LocalStorage
+import it.bereadysoftware.assistant.common.data.integration.ControlsAuthRequiredSetting
+import it.bereadysoftware.assistant.common.util.GestureAction
+import it.bereadysoftware.assistant.common.util.HAGesture
+import it.bereadysoftware.assistant.di.qualifiers.NamedIntegrationStorage
+import it.bereadysoftware.assistant.di.qualifiers.NamedThemesStorage
 import java.util.concurrent.atomic.AtomicBoolean
 import javax.inject.Inject
 import kotlinx.coroutines.sync.Mutex

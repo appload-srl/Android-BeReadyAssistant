@@ -3,11 +3,11 @@
 
     <application>
         <activity
-            android:name="it.bereadysoftware.assistant.android.launcher.LauncherActivity"
+            android:name="it.bereadysoftware.assistantlauncher.LauncherActivity"
             android:exported="true"
             android:label="Onboarding WIP"
             android:windowSoftInputMode="adjustResize"
-            android:taskAffinity="it.bereadysoftware.assistant.android.onboarding.wip">
+            android:taskAffinity="it.bereadysoftware.assistant.onboarding.wip">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

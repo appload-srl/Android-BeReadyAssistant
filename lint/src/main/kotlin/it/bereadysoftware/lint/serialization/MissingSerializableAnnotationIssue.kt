@@ -37,8 +37,8 @@ private val WELL_KNOWN_SERIALIZABLE_TYPES = listOf(
     "java.lang.String",
 )
 private val ANY_SERIALIZER_TYPES = listOf(
-    "it.bereadysoftware.assistant.android.common.util.AnySerializer",
-    "it.bereadysoftware.assistant.android.common.util.MapAnySerializer",
+    "it.bereadysoftware.assistant.common.util.AnySerializer",
+    "it.bereadysoftware.assistant.common.util.MapAnySerializer",
 )
 private val ISSUE_IMPLEMENTATION = Implementation(
     MissingSerializableAnnotationIssue.IssueDetector::class.java,

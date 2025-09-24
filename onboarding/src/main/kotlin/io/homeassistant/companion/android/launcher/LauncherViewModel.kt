@@ -1,15 +1,15 @@
-package it.bereadysoftware.assistant.android.launcher
+package it.bereadysoftware.assistantlauncher
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.work.WorkManager
 import dagger.hilt.android.lifecycle.HiltViewModel
-import it.bereadysoftware.assistant.android.common.data.authentication.SessionState
-import it.bereadysoftware.assistant.android.common.data.network.NetworkState
-import it.bereadysoftware.assistant.android.common.data.network.NetworkStatusMonitor
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.util.ResyncRegistrationWorker.Companion.enqueueResyncRegistration
-import it.bereadysoftware.assistant.android.database.server.Server
+import it.bereadysoftware.assistant.common.data.authentication.SessionState
+import it.bereadysoftware.assistant.common.data.network.NetworkState
+import it.bereadysoftware.assistant.common.data.network.NetworkStatusMonitor
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.util.ResyncRegistrationWorker.Companion.enqueueResyncRegistration
+import it.bereadysoftware.assistant.database.server.Server
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow

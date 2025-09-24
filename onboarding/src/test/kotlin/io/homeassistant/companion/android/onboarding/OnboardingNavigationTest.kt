@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding
+package it.bereadysoftware.assistant.onboarding
 
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.test.ExperimentalTestApi
@@ -29,23 +29,23 @@ import io.mockk.just
 import io.mockk.mockk
 import io.mockk.mockkStatic
 import io.mockk.verify
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
-import it.bereadysoftware.assistant.android.compose.navigateToUri
-import it.bereadysoftware.assistant.android.onboarding.connection.CONNECTION_SCREEN_TAG
-import it.bereadysoftware.assistant.android.onboarding.connection.ConnectionNavigationEvent
-import it.bereadysoftware.assistant.android.onboarding.connection.ConnectionViewModel
-import it.bereadysoftware.assistant.android.onboarding.manualserver.navigation.ManualServerRoute
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation.NameYourDeviceRoute
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.HomeAssistantInstance
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.HomeAssistantSearcher
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.ServerDiscoveryModule
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation.ServerDiscoveryRoute
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation.navigateToServerDiscovery
-import it.bereadysoftware.assistant.android.onboarding.welcome.navigation.WelcomeRoute
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.compose.navigateToUri
+import it.bereadysoftware.assistant.onboarding.connection.CONNECTION_SCREEN_TAG
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionNavigationEvent
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionViewModel
+import it.bereadysoftware.assistant.onboarding.manualserver.navigation.ManualServerRoute
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.navigation.NameYourDeviceRoute
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.HomeAssistantInstance
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.HomeAssistantSearcher
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscoveryModule
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.navigation.ServerDiscoveryRoute
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.navigation.navigateToServerDiscovery
+import it.bereadysoftware.assistant.onboarding.welcome.navigation.WelcomeRoute
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.stringResource
+import it.bereadysoftware.assistantHiltComponentActivity
 import java.net.URL
 import junit.framework.TestCase.assertTrue
 import kotlinx.coroutines.channels.Channel

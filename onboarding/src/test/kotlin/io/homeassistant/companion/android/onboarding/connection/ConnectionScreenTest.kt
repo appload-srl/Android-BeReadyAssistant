@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.connection
+package it.bereadysoftware.assistant.onboarding.connection
 
 import android.webkit.WebViewClient
 import androidx.compose.ui.test.assertIsDisplayed
@@ -8,10 +8,11 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.onboarding.R
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.onboarding.R
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionScreen
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.stringResource
+import it.bereadysoftware.assistantHiltComponentActivity
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test

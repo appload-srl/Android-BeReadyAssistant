@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "it.bereadysoftware.assistant.android.testing.unit"
+    namespace = "it.bereadysoftware.assistanttesting.unit"
 
     compileSdk = libs.versions.androidSdk.compile.get().toInt()
 

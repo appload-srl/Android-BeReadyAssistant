@@ -1,9 +1,10 @@
-package it.bereadysoftware.assistant.android.data.wear
+package it.bereadysoftware.assistantdata.wear
 
-import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.PATH_DNS_LOOKUP
-import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.decodeDNSResult
-import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.encodeDNSRequest
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.common.util.WearDataMessages.DnsLookup.PATH_DNS_LOOKUP
+import it.bereadysoftware.assistant.common.util.WearDataMessages.DnsLookup.decodeDNSResult
+import it.bereadysoftware.assistant.common.util.WearDataMessages.DnsLookup.encodeDNSRequest
+import it.bereadysoftware.assistant.data.wear.WearDnsRequestListener
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit5Extension
 import java.net.InetAddress
 import kotlinx.coroutines.test.runTest
 import okhttp3.Dns

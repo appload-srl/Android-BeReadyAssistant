@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.splash
+package it.bereadysoftware.assistantsplash
 
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import org.junit.Rule

@@ -1,0 +1,115 @@
+package it.bereadysoftware.assistant.controls
+
+import android.annotation.SuppressLint
+import android.app.PendingIntent
+import android.content.Context
+import android.content.Intent
+import android.os.Build
+import android.service.controls.Control
+import android.service.controls.actions.ControlAction
+import androidx.annotation.RequiresApi
+import androidx.core.content.ContextCompat
+import com.mikepenz.iconics.IconicsDrawable
+import com.mikepenz.iconics.utils.sizeDp
+import com.mikepenz.iconics.utils.toAndroidIconCompat
+import it.bereadysoftware.assistant.common.R
+import it.bereadysoftware.assistant.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.common.data.integration.domain
+import it.bereadysoftware.assistant.common.data.integration.friendlyState
+import it.bereadysoftware.assistant.common.data.integration.getIcon
+import it.bereadysoftware.assistant.common.data.integration.isActive
+import it.bereadysoftware.assistant.webview.WebViewActivity
+
+@RequiresApi(Build.VERSION_CODES.R)
+interface HaControl {
+
+    @SuppressLint("ResourceType")
+    fun createControl(context: Context, entity: Entity, info: HaControlInfo): Control {
+        val controlPath = "entityId:${info.entityId}"
+        val control = Control.StatefulBuilder(
+            info.systemId,
+            PendingIntent.getActivity(
+                context,
+                controlPath.hashCode(),
+                WebViewActivity.Companion.newInstance(
+                    context.applicationContext,
+                    controlPath,
+                    info.serverId,
+                ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                PendingIntent.FLAG_CANCEL_CURRENT or PendingIntent.FLAG_MUTABLE,
+            ),
+        )
+        control.setTitle((entity.attributes["friendly_name"] ?: entity.entityId) as CharSequence)
+        control.setSubtitle(info.area?.name ?: "")
+        control.setDeviceType(getDeviceType(entity))
+
+        if (info.splitMultiServerIntoStructure && info.serverName != null) {
+            control.setZone(info.area?.name ?: getDomainString(context, entity))
+            control.setStructure(info.serverName)
+        } else {
+            control.setZone(
+                (if (info.serverName != null) "${info.serverName}: " else "") +
+                    (info.area?.name ?: getDomainString(context, entity)),
+            )
+        }
+        control.setStatus(Control.STATUS_OK)
+        control.setStatusText(entity.friendlyState(context))
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            control.setAuthRequired(info.authRequired)
+        }
+        if (entity.attributes["icon"]?.toString()?.startsWith("mdi:") == true &&
+            !entity.attributes["icon"]?.toString()?.substringAfter(":").isNullOrBlank()
+        ) {
+            val iconName = entity.attributes["icon"]!!.toString().split(':')[1]
+            val iconDrawable =
+                IconicsDrawable(context, "cmd-$iconName").apply {
+                    sizeDp = 48
+                }
+            if (iconDrawable.icon != null) {
+                val colorTint = when {
+                    entity.domain == "light" && entity.state == "on" -> R.color.colorDeviceControlsLightOn
+                    entity.domain == "camera" -> R.color.colorDeviceControlsCamera
+                    entity.domain == "climate" && entity.state == "heat" -> R.color.colorDeviceControlsThermostatHeat
+                    entity.state in listOf(
+                        "off",
+                        "unavailable",
+                        "unknown",
+                    ) -> R.color.colorDeviceControlsOff
+                    else -> R.color.colorDeviceControlsDefaultOn
+                }
+
+                iconDrawable.setTint(ContextCompat.getColor(context, colorTint))
+                control.setCustomIcon(iconDrawable.toAndroidIconCompat().toIcon(context))
+            }
+        } else {
+            // Specific override for some domain icons to match HA frontend rather than provided device type
+            val iconOverride = listOf("media_player", "number")
+            if (entity.domain in iconOverride) {
+                val icon = IconicsDrawable(context, entity.getIcon(context)).apply { sizeDp = 48 }
+                val tint = if (entity.isActive()) {
+                    R.color.colorDeviceControlsDefaultOn
+                } else {
+                    R.color.colorDeviceControlsOff
+                }
+                icon.setTint(ContextCompat.getColor(context, tint))
+                control.setCustomIcon(icon.toAndroidIconCompat().toIcon(context))
+            }
+        }
+
+        return provideControlFeatures(context, control, entity, info).build()
+    }
+
+    fun provideControlFeatures(
+        context: Context,
+        control: Control.StatefulBuilder,
+        entity: Entity,
+        info: HaControlInfo,
+    ): Control.StatefulBuilder
+
+    fun getDeviceType(entity: Entity): Int
+
+    fun getDomainString(context: Context, entity: Entity): String
+
+    suspend fun performAction(integrationRepository: IntegrationRepository, action: ControlAction): Boolean
+}

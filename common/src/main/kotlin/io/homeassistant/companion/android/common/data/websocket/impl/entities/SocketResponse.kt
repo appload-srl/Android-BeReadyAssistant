@@ -1,8 +1,8 @@
-package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.common.data.websocket.impl.entities
 
-import it.bereadysoftware.assistant.android.common.util.UnknownJsonContent
-import it.bereadysoftware.assistant.android.common.util.UnknownJsonContentBuilder
-import it.bereadysoftware.assistant.android.common.util.UnknownJsonContentDeserializer
+import it.bereadysoftware.assistant.common.util.UnknownJsonContent
+import it.bereadysoftware.assistant.common.util.UnknownJsonContentBuilder
+import it.bereadysoftware.assistant.common.util.UnknownJsonContentDeserializer
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonElement

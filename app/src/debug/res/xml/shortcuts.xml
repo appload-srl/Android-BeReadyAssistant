@@ -9,7 +9,7 @@
         android:shortcutShortLabel="@string/dev_playground_label">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="it.bereadysoftware.assistant.android.developer.DevPlaygroundActivity"
-            android:targetPackage="it.bereadysoftware.assistant.android.debug" />
+            android:targetClass="it.bereadysoftware.assistant.developer.DevPlaygroundActivity"
+            android:targetPackage="it.bereadysoftware.assistant.debug" />
     </shortcut>
 </shortcuts>

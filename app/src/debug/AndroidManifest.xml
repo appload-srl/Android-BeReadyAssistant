@@ -3,18 +3,18 @@
 
     <application tools:ignore="MissingApplicationIcon">
 
-        <activity android:name=".launch.LaunchActivity">
+        <activity android:name="it.bereadysoftware.assistant.launch.LaunchActivity">
             <meta-data android:name="android.app.shortcuts"
                 android:resource="@xml/shortcuts" />
         </activity>
 
-        <activity android:name=".developer.DevPlaygroundActivity"
+        <activity android:name="it.bereadysoftware.assistant.developer.DevPlaygroundActivity"
             android:exported="true" />
 
-        <activity android:name=".developer.catalog.HAComposeCatalogActivity"
+        <activity android:name="it.bereadysoftware.assistant.developer.catalog.HAComposeCatalogActivity"
             android:exported="true" />
 
-        <activity android:name=".developer.DemoExoPlayerActivity"
+        <activity android:name="it.bereadysoftware.assistant.developer.DemoExoPlayerActivity"
             android:supportsPictureInPicture="true"
             android:resizeableActivity="true"
             android:exported="false"

@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.sensors
+package it.bereadysoftware.assistantsensors
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.sensors.SensorManager
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.sensors.SensorManager
 
 class LocationSensorManager :
     BroadcastReceiver(),
@@ -14,15 +14,15 @@ class LocationSensorManager :
         const val MINIMUM_ACCURACY = 200
 
         const val ACTION_REQUEST_LOCATION_UPDATES =
-            "it.bereadysoftware.assistant.android.background.REQUEST_UPDATES"
+            "it.bereadysoftware.assistantbackground.REQUEST_UPDATES"
         const val ACTION_REQUEST_ACCURATE_LOCATION_UPDATE =
-            "it.bereadysoftware.assistant.android.background.REQUEST_ACCURATE_UPDATE"
+            "it.bereadysoftware.assistantbackground.REQUEST_ACCURATE_UPDATE"
         const val ACTION_PROCESS_LOCATION =
-            "it.bereadysoftware.assistant.android.background.PROCESS_UPDATES"
+            "it.bereadysoftware.assistantbackground.PROCESS_UPDATES"
         const val ACTION_PROCESS_GEO =
-            "it.bereadysoftware.assistant.android.background.PROCESS_GEOFENCE"
+            "it.bereadysoftware.assistantbackground.PROCESS_GEOFENCE"
         const val ACTION_FORCE_HIGH_ACCURACY =
-            "it.bereadysoftware.assistant.android.background.FORCE_HIGH_ACCURACY"
+            "it.bereadysoftware.assistantbackground.FORCE_HIGH_ACCURACY"
 
         val backgroundLocation = SensorManager.BasicSensor(
             "location_background",

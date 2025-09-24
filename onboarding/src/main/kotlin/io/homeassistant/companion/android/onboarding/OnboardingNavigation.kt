@@ -1,23 +1,23 @@
-package it.bereadysoftware.assistant.android.onboarding
+package it.bereadysoftware.assistant.onboarding
 
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.navOptions
 import androidx.navigation.navigation
-import it.bereadysoftware.assistant.android.HAStartDestinationRoute
-import it.bereadysoftware.assistant.android.compose.navigateToUri
-import it.bereadysoftware.assistant.android.onboarding.connection.navigation.ConnectionRoute
-import it.bereadysoftware.assistant.android.onboarding.connection.navigation.connectionScreen
-import it.bereadysoftware.assistant.android.onboarding.connection.navigation.navigateToConnection
-import it.bereadysoftware.assistant.android.onboarding.manualserver.navigation.manualServerScreen
-import it.bereadysoftware.assistant.android.onboarding.manualserver.navigation.navigateToManualServer
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation.nameYourDeviceScreen
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation.navigateToNameYourDevice
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation.navigateToServerDiscovery
-import it.bereadysoftware.assistant.android.onboarding.serverdiscovery.navigation.serverDiscoveryScreen
-import it.bereadysoftware.assistant.android.onboarding.welcome.navigation.WelcomeRoute
-import it.bereadysoftware.assistant.android.onboarding.welcome.navigation.welcomeScreen
+import it.bereadysoftware.assistant.HAStartDestinationRoute
+import it.bereadysoftware.assistant.compose.navigateToUri
+import it.bereadysoftware.assistant.onboarding.connection.navigation.ConnectionRoute
+import it.bereadysoftware.assistant.onboarding.connection.navigation.connectionScreen
+import it.bereadysoftware.assistant.onboarding.connection.navigation.navigateToConnection
+import it.bereadysoftware.assistant.onboarding.manualserver.navigation.manualServerScreen
+import it.bereadysoftware.assistant.onboarding.manualserver.navigation.navigateToManualServer
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.navigation.nameYourDeviceScreen
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.navigation.navigateToNameYourDevice
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.navigation.navigateToServerDiscovery
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.navigation.serverDiscoveryScreen
+import it.bereadysoftware.assistant.onboarding.welcome.navigation.WelcomeRoute
+import it.bereadysoftware.assistant.onboarding.welcome.navigation.welcomeScreen
 import kotlinx.serialization.Serializable
 
 @Serializable

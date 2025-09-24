@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.loading.navigation
+package it.bereadysoftware.assistantloading.navigation
 
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.compose.composable
-import it.bereadysoftware.assistant.android.loading.LoadingScreen
+import it.bereadysoftware.assistantloading.LoadingScreen
 import kotlinx.serialization.Serializable
 
 @Serializable

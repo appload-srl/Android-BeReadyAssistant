@@ -1,11 +1,12 @@
-package it.bereadysoftware.assistant.android.webview
+package it.bereadysoftware.assistantwebview
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.util.compose.media.player.FakePlayer
+import it.bereadysoftware.assistant.util.compose.media.player.FakePlayer
+import it.bereadysoftware.assistant.webview.WebViewContentScreen
 
 class WebViewContentScreenScreenshotTest {
 

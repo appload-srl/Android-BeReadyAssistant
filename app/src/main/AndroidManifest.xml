@@ -58,7 +58,7 @@
     <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
 
     <application
-        android:name="it.bereadysoftware.assistant.android.HomeAssistantApplication"
+        android:name="it.bereadysoftware.assistant.HomeAssistantApplication"
         android:allowBackup="true"
         android:fullBackupContent="@xml/backup_rules"
         android:dataExtractionRules="@xml/backup_rules_android12"
@@ -76,7 +76,7 @@
         tools:targetApi="tiramisu">
 
         <!-- Start things like SensorWorker on device boot -->
-        <receiver android:name=".websocket.WebsocketBroadcastReceiver"
+        <receiver android:name="it.bereadysoftware.assistant.websocket.WebsocketBroadcastReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
@@ -90,7 +90,7 @@
                 <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
             </intent-filter>
         </receiver>
-        <receiver android:name=".sensors.SensorReceiver"
+        <receiver android:name="it.bereadysoftware.assistant.sensors.SensorReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
@@ -102,16 +102,16 @@
                 <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
                 <action android:name="android.bluetooth.device.action.ACL_CONNECTED" />
                 <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
-                <action android:name="it.bereadysoftware.assistant.android.UPDATE_SENSORS" />
+                <action android:name="it.bereadysoftware.assistantUPDATE_SENSORS" />
             </intent-filter>
         </receiver>
 
-        <receiver android:name=".widgets.button.ButtonWidget" android:label="@string/widget_button_image_description"
+        <receiver android:name="it.bereadysoftware.assistant.widgets.button.ButtonWidget" android:label="@string/widget_button_image_description"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.ButtonWidget.CALL_SERVICE" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.ButtonWidget.CALL_SERVICE_AUTH" />
+                <action android:name="it.bereadysoftware.assistantwidgets.ButtonWidget.CALL_SERVICE" />
+                <action android:name="it.bereadysoftware.assistantwidgets.ButtonWidget.CALL_SERVICE_AUTH" />
             </intent-filter>
 
             <meta-data
@@ -119,11 +119,11 @@
                 android:resource="@xml/button_widget_info" />
         </receiver>
 
-        <receiver android:name=".widgets.camera.CameraWidget" android:label="@string/widget_camera_description"
+        <receiver android:name="it.bereadysoftware.assistant.widgets.camera.CameraWidget" android:label="@string/widget_camera_description"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.camera.CameraWidget.UPDATE_IMAGE" />
+                <action android:name="it.bereadysoftware.assistantwidgets.camera.CameraWidget.UPDATE_IMAGE" />
             </intent-filter>
 
             <meta-data
@@ -131,7 +131,7 @@
                 android:resource="@xml/camera_widget_info" />
         </receiver>
 
-        <receiver android:name=".widgets.entity.EntityWidget" android:label="@string/widget_static_image_description"
+        <receiver android:name="it.bereadysoftware.assistant.widgets.entity.EntityWidget" android:label="@string/widget_static_image_description"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
@@ -142,7 +142,7 @@
                 android:resource="@xml/entity_widget_info" />
         </receiver>
 
-        <receiver android:name=".widgets.todo.TodoWidget" android:label="@string/widget_todo_label"
+        <receiver android:name="it.bereadysoftware.assistant.widgets.todo.TodoWidget" android:label="@string/widget_todo_label"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
@@ -153,16 +153,16 @@
                 android:resource="@xml/todo_widget_info" />
         </receiver>
 
-        <receiver android:name=".widgets.mediaplayer.MediaPlayerControlsWidget" android:label="@string/widget_media_player_description"
+        <receiver android:name="it.bereadysoftware.assistant.widgets.mediaplayer.MediaPlayerControlsWidget" android:label="@string/widget_media_player_description"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.media_player_controls.MediaPlayerControlsWidget.UPDATE_MEDIA_IMAGE" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.media_player_controls.MediaPlayerControlsWidget.CALL_PREV_TRACK" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.media_player_controls.MediaPlayerControlsWidget.CALL_REWIND" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.media_player_controls.MediaPlayerControlsWidget.CALL_PLAYPAUSE" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.media_player_controls.MediaPlayerControlsWidget.CALL_FASTFORWARD" />
-                <action android:name="it.bereadysoftware.assistant.android.widgets.media_player_controls.MediaPlayerControlsWidget.CALL_NEXT_TRACK" />
+                <action android:name="it.bereadysoftware.assistantwidgets.media_player_controls.MediaPlayerControlsWidget.UPDATE_MEDIA_IMAGE" />
+                <action android:name="it.bereadysoftware.assistantwidgets.media_player_controls.MediaPlayerControlsWidget.CALL_PREV_TRACK" />
+                <action android:name="it.bereadysoftware.assistantwidgets.media_player_controls.MediaPlayerControlsWidget.CALL_REWIND" />
+                <action android:name="it.bereadysoftware.assistantwidgets.media_player_controls.MediaPlayerControlsWidget.CALL_PLAYPAUSE" />
+                <action android:name="it.bereadysoftware.assistantwidgets.media_player_controls.MediaPlayerControlsWidget.CALL_FASTFORWARD" />
+                <action android:name="it.bereadysoftware.assistantwidgets.media_player_controls.MediaPlayerControlsWidget.CALL_NEXT_TRACK" />
             </intent-filter>
 
             <meta-data
@@ -170,7 +170,7 @@
                 android:resource="@xml/media_player_control_widget_info" />
         </receiver>
 
-        <receiver android:name=".widgets.template.TemplateWidget" android:label="@string/template_widget"
+        <receiver android:name="it.bereadysoftware.assistant.widgets.template.TemplateWidget" android:label="@string/template_widget"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
@@ -179,7 +179,7 @@
                 <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
                 <action android:name="android.bluetooth.device.action.ACL_CONNECTED" />
                 <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
-                <action android:name="it.bereadysoftware.assistant.android.background.REQUEST_SENSORS_UPDATE" />
+                <action android:name="it.bereadysoftware.assistantbackground.REQUEST_SENSORS_UPDATE" />
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
 
@@ -188,54 +188,54 @@
                 android:resource="@xml/template_widget_info" />
         </receiver>
 
-        <activity android:name=".widgets.button.ButtonWidgetConfigureActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.button.ButtonWidgetConfigureActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
         </activity>
-        <activity android:name=".widgets.common.WidgetAuthenticationActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.common.WidgetAuthenticationActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true"
             android:theme="@style/Theme.Transparent">
         </activity>
-        <activity android:name=".widgets.camera.CameraWidgetConfigureActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.camera.CameraWidgetConfigureActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
         </activity>
-        <activity android:name=".widgets.entity.EntityWidgetConfigureActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.entity.EntityWidgetConfigureActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
         </activity>
-        <activity android:name=".widgets.todo.TodoWidgetConfigureActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.todo.TodoWidgetConfigureActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
         </activity>
-        <activity android:name=".widgets.mediaplayer.MediaPlayerControlsWidgetConfigureActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.mediaplayer.MediaPlayerControlsWidgetConfigureActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
         </activity>
-        <activity android:name=".widgets.template.TemplateWidgetConfigureActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.template.TemplateWidgetConfigureActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
             </intent-filter>
         </activity>
 
-        <service android:name=".sensors.NotificationSensorManager"
+        <service android:name="it.bereadysoftware.assistant.sensors.NotificationSensorManager"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
             android:exported="true">
             <intent-filter>
@@ -243,22 +243,22 @@
             </intent-filter>
         </service>
 
-        <service android:name=".controls.HaControlsProviderService"
+        <service android:name="it.bereadysoftware.assistant.controls.HaControlsProviderService"
             android:permission="android.permission.BIND_CONTROLS"
             android:exported="true">
             <meta-data
                 android:name="android.service.controls.META_DATA_PANEL_ACTIVITY"
-                android:value="${applicationId}/it.bereadysoftware.assistant.android.controls.HaControlsPanelActivity" />
+                android:value="${applicationId}/it.bereadysoftware.assistantcontrols.HaControlsPanelActivity" />
             <intent-filter>
                 <action android:name="android.service.controls.ControlsProviderService"/>
             </intent-filter>
         </service>
 
-        <activity android:name=".controls.HaControlsPanelActivity"
+        <activity android:name="it.bereadysoftware.assistant.controls.HaControlsPanelActivity"
             android:permission="android.permission.BIND_CONTROLS"
             android:exported="true"
             android:resizeableActivity="true"
-            android:taskAffinity="it.bereadysoftware.assistant.android.controls"
+            android:taskAffinity="it.bereadysoftware.assistantcontrols"
             android:enabled="false" />
 
         <receiver
@@ -271,7 +271,7 @@
             And Action would just force the update of the sensor nothing else.
             -->
             <intent-filter>
-                <action android:name="it.bereadysoftware.assistant.android.background.REQUEST_ACCURATE_UPDATE" />
+                <action android:name="it.bereadysoftware.assistantbackground.REQUEST_ACCURATE_UPDATE" />
             </intent-filter>
         </receiver>
 
@@ -280,11 +280,11 @@
             android:enabled="true"
             android:exported="false">
             <intent-filter>
-                <action android:name="it.bereadysoftware.assistant.android.background.REQUEST_ACTIVITY_UPDATES" />
+                <action android:name="it.bereadysoftware.assistantbackground.REQUEST_ACTIVITY_UPDATES" />
             </intent-filter>
         </receiver>
 
-        <activity android:name=".launch.LaunchActivity"
+        <activity android:name="it.bereadysoftware.assistant.launch.LaunchActivity"
             android:exported="true"
             android:theme="@style/Theme.LaunchScreen">
             <intent-filter>
@@ -310,7 +310,7 @@
 
         <activity-alias
             android:name=".launch.LauncherAlias"
-            android:targetActivity=".launch.LaunchActivity"
+            android:targetActivity="it.bereadysoftware.assistant.launch.LaunchActivity"
             android:enabled="false"
             android:exported="true">
             <intent-filter>
@@ -320,7 +320,7 @@
             </intent-filter>
         </activity-alias>
 
-        <activity android:name=".launch.link.LinkActivity"
+        <activity android:name="it.bereadysoftware.assistant.launch.link.LinkActivity"
             android:exported="true"
             android:launchMode="singleTask">
             <intent-filter android:autoVerify="true">
@@ -357,13 +357,13 @@
         </activity>
 
         <activity
-            android:name=".onboarding.OnboardingActivity"
+            android:name="it.bereadysoftware.assistant.onboarding.OnboardingActivity"
             android:configChanges="orientation|screenSize|keyboard|keyboardHidden|navigation"
             android:theme="@style/Theme.HomeAssistant.Config" />
 
         <activity
             android:name=".settings.wear.SettingsWearActivity"
-            android:parentActivityName=".settings.SettingsActivity"
+            android:parentActivityName="it.bereadysoftware.assistant.settings.SettingsActivity"
             android:configChanges="orientation|screenSize"
             android:exported="true"
             android:theme="@style/Theme.HomeAssistant.Config">
@@ -380,7 +380,7 @@
 
         <activity
             android:name=".settings.wear.views.SettingsWearMainView"
-            android:parentActivityName=".settings.SettingsActivity"
+            android:parentActivityName="it.bereadysoftware.assistant.settings.SettingsActivity"
             android:configChanges="orientation|screenSize"
             android:theme="@style/Theme.HomeAssistant.Config" />
 
@@ -395,21 +395,21 @@
         </service>
         
         <activity
-            android:name=".webview.WebViewActivity"
+            android:name="it.bereadysoftware.assistant.webview.WebViewActivity"
             android:supportsPictureInPicture="true"
             android:resizeableActivity="true"
             android:exported="false"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation" />
 
         <activity
-            android:name=".settings.SettingsActivity"
-            android:parentActivityName=".webview.WebViewActivity"
+            android:name="it.bereadysoftware.assistant.settings.SettingsActivity"
+            android:parentActivityName="it.bereadysoftware.assistant.webview.WebViewActivity"
             android:exported="false"
             android:configChanges="orientation|screenSize"
             android:theme="@style/Theme.HomeAssistant.Config" />
 
         <activity
-            android:name=".nfc.TagReaderActivity"
+            android:name="it.bereadysoftware.assistant.nfc.TagReaderActivity"
             android:label="@string/tag_reader_title"
             android:exported="true">
             <tools:validation testUrl="https://www.home-assistant.io/tag/123e4567-e89b-12d3-a456-426614174000" />
@@ -435,12 +435,12 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".nfc.NfcSetupActivity"
+            android:name="it.bereadysoftware.assistant.nfc.NfcSetupActivity"
             android:exported="false"
             android:label="@string/nfc_title_nfc_setup"
             android:theme="@style/Theme.HomeAssistant.Config" />
 
-        <activity android:name=".share.ShareActivity"
+        <activity android:name="it.bereadysoftware.assistant.share.ShareActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
@@ -450,15 +450,15 @@
         </activity>
 
         <activity
-            android:name=".barcode.BarcodeScannerActivity"
+            android:name="it.bereadysoftware.assistant.barcode.BarcodeScannerActivity"
             android:exported="false"
             android:theme="@style/Theme.HomeAssistant.Config" />
 
-        <activity android:name=".assist.AssistActivity"
+        <activity android:name="it.bereadysoftware.assistant.assist.AssistActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize"
             android:launchMode="singleTask"
-            android:taskAffinity="it.bereadysoftware.assistant.android.assist"
+            android:taskAffinity="it.bereadysoftware.assistantassist"
             android:autoRemoveFromRecents="true"
             android:showWhenLocked="true"
             android:theme="@style/Theme.HomeAssistant.Assist">
@@ -469,7 +469,7 @@
         </activity>
         <activity-alias
             android:name=".assist.VoiceCommandIntentActivity"
-            android:targetActivity=".assist.AssistActivity"
+            android:targetActivity="it.bereadysoftware.assistant.assist.AssistActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.VOICE_COMMAND" />
@@ -477,7 +477,7 @@
             </intent-filter>
         </activity-alias>
 
-        <activity android:name=".widgets.assist.AssistShortcutActivity"
+        <activity android:name="it.bereadysoftware.assistant.widgets.assist.AssistShortcutActivity"
             android:label="@string/assist_shortcut"
             android:icon="@mipmap/ic_assist_launcher"
             android:exported="true"
@@ -499,7 +499,7 @@
         </provider>
 
         <activity
-            android:name=".qs.TilePreferenceActivity"
+            android:name="it.bereadysoftware.assistant.qs.TilePreferenceActivity"
             android:exported="true"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
@@ -508,7 +508,7 @@
         </activity>
 
         <service
-            android:name=".qs.Tile1Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile1Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_1"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -518,7 +518,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile2Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile2Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_2"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -528,7 +528,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile3Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile3Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_3"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -538,7 +538,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile4Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile4Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_4"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -548,7 +548,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile5Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile5Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_5"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -558,7 +558,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile6Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile6Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_6"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -568,7 +568,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile7Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile7Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_7"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -578,7 +578,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile8Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile8Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_8"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -588,7 +588,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile9Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile9Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_9"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -598,7 +598,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile10Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile10Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_10"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -608,7 +608,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile11Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile11Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_11"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -618,7 +618,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile12Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile12Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_12"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -628,7 +628,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile13Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile13Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_13"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -639,7 +639,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile14Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile14Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_14"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -650,7 +650,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile15Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile15Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_15"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -661,7 +661,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile16Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile16Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_16"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -672,7 +672,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile17Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile17Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_17"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -683,7 +683,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile18Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile18Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_18"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -694,7 +694,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile19Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile19Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_19"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -705,7 +705,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile20Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile20Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_20"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -716,7 +716,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile21Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile21Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_21"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -727,7 +727,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile22Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile22Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_22"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -738,7 +738,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile23Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile23Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_23"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -749,7 +749,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile24Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile24Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_24"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -760,7 +760,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile25Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile25Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_25"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -771,7 +771,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile26Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile26Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_26"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -782,7 +782,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile27Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile27Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_27"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -793,7 +793,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile28Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile28Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_28"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -804,7 +804,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile29Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile29Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_29"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -815,7 +815,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile30Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile30Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_30"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -826,7 +826,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile31Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile31Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_31"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -837,7 +837,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile32Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile32Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_32"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -848,7 +848,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile33Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile33Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_33"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -859,7 +859,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile34Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile34Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_34"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -870,7 +870,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile35Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile35Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_35"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -881,7 +881,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile36Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile36Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_36"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -892,7 +892,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile37Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile37Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_37"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -903,7 +903,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile38Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile38Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_38"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -914,7 +914,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile39Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile39Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_39"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -925,7 +925,7 @@
             </intent-filter>
         </service>
         <service
-            android:name=".qs.Tile40Service"
+            android:name="it.bereadysoftware.assistant.qs.Tile40Service"
             android:icon="@drawable/ic_stat_ic_notification"
             android:label="@string/tile_40"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
@@ -946,7 +946,7 @@
         </service>
 
         <receiver
-            android:name=".notifications.NotificationActionReceiver"
+            android:name="it.bereadysoftware.assistant.notifications.NotificationActionReceiver"
             android:enabled="true"
             android:exported="false" />
 

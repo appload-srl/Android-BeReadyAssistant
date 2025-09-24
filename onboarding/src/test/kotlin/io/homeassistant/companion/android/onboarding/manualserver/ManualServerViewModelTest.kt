@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.onboarding.manualserver
+package it.bereadysoftware.assistant.onboarding.manualserver
 
 import android.webkit.URLUtil
 import app.cash.turbine.turbineScope
 import io.mockk.every
 import io.mockk.mockkStatic
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit5Extension
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals

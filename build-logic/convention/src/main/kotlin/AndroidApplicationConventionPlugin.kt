@@ -1,11 +1,11 @@
 import com.android.build.api.dsl.ApplicationExtension
-import it.bereadysoftware.assistant.android.getPluginId
+import it.bereadysoftware.assistant.getPluginId
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.apply
 import org.gradle.kotlin.dsl.configure
 
-private const val APPLICATION_ID = "it.bereadysoftware.assistant.android"
+private const val APPLICATION_ID = "it.bereadysoftware.assistant"
 
 /**
  * A convention plugin that applies common configurations to Android application modules.

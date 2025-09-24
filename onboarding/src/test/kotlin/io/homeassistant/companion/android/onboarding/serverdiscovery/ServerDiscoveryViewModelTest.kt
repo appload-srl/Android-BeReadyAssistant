@@ -1,11 +1,22 @@
-package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.onboarding.serverdiscovery
 
 import app.cash.turbine.test
 import io.mockk.every
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.DELAY_AFTER_FIRST_DISCOVERY
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.DELAY_BEFORE_DISPLAY_DISCOVERY
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.DiscoveryFailedException
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.HomeAssistantInstance
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.HomeAssistantSearcher
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.NoServerFound
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscovered
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscoveryViewModel
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServersDiscovered
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.Started
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.TIMEOUT_NO_SERVER_FOUND
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit5Extension
 import java.net.URL
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableSharedFlow
@@ -67,7 +78,8 @@ class ServerDiscoveryViewModelTest {
     @Test
     fun `Given one server discovered before DELAY_BEFORE_DISPLAY_DISCOVERY when collecting from discoveryFlow then discoveryFlow emits Started then ServerDiscovered after DELAY_BEFORE_DISPLAY_DISCOVERY`() = runTest {
         createViewModel()
-        val instance = HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
+        val instance =
+            HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
 
         viewModel.discoveryFlow.test {
             discoveredInstanceFlow.emit(instance)
@@ -86,7 +98,8 @@ class ServerDiscoveryViewModelTest {
     @Test
     fun `Given TIMEOUT_NO_SERVER_FOUND occurs without discoveries when a server is found later then discoveryFlow emits Started then NoServerFound then ServerDiscovered`() = runTest {
         createViewModel()
-        val instance = HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
+        val instance =
+            HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
 
         viewModel.discoveryFlow.test {
             assertEquals(Started, awaitItem())
@@ -111,8 +124,10 @@ class ServerDiscoveryViewModelTest {
     @Test
     fun `Given multiple servers discovered when collecting from discoveryFlow then discoveryFlow emits Started then ServerDiscovered then ServersDiscovered after DELAY_AFTER_FIRST_DISCOVERY`() = runTest {
         createViewModel()
-        val instance1 = HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
-        val instance2 = HomeAssistantInstance("Server 2", URL("http://server2.local:8123"), testHAVersion)
+        val instance1 =
+            HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
+        val instance2 =
+            HomeAssistantInstance("Server 2", URL("http://server2.local:8123"), testHAVersion)
 
         viewModel.discoveryFlow.test {
             assertEquals(Started, awaitItem())
@@ -141,8 +156,10 @@ class ServerDiscoveryViewModelTest {
     @Test
     fun `Given multiple servers discovered multiple times when collecting from discoveryFlow then discoveryFlow emits ServersDiscovered without duplicates and only once`() = runTest {
         createViewModel()
-        val instance1 = HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
-        val instance2 = HomeAssistantInstance("Server 2", URL("http://server2.local:8123"), testHAVersion)
+        val instance1 =
+            HomeAssistantInstance("Server 1", URL("http://server1.local:8123"), testHAVersion)
+        val instance2 =
+            HomeAssistantInstance("Server 2", URL("http://server2.local:8123"), testHAVersion)
 
         viewModel.discoveryFlow.test {
             assertEquals(Started, awaitItem())
@@ -176,7 +193,8 @@ class ServerDiscoveryViewModelTest {
     @Test
     fun `Given discoveryFlow emitted Started then ServerDiscovered when onDismissOneServerFound is invoked then discoveryFlow emits ServersDiscovered`() = runTest {
         createViewModel()
-        val instance = HomeAssistantInstance("Test Server", URL("http://test.local:8123"), testHAVersion)
+        val instance =
+            HomeAssistantInstance("Test Server", URL("http://test.local:8123"), testHAVersion)
 
         viewModel.discoveryFlow.test {
             assertEquals(Started, awaitItem())

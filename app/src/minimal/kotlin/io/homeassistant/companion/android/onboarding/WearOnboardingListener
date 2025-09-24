@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding
+package it.bereadysoftware.assistant.onboarding
 
 class WearOnboardingListener {
     // No op

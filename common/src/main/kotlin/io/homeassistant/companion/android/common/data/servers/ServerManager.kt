@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.common.data.servers
+package it.bereadysoftware.assistant.common.data.servers
 
-import it.bereadysoftware.assistant.android.common.data.authentication.AuthenticationRepository
-import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
-import it.bereadysoftware.assistant.android.common.data.websocket.WebSocketRepository
-import it.bereadysoftware.assistant.android.database.server.Server
-import it.bereadysoftware.assistant.android.database.server.ServerType
+import it.bereadysoftware.assistant.common.data.authentication.AuthenticationRepository
+import it.bereadysoftware.assistant.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.common.data.websocket.WebSocketRepository
+import it.bereadysoftware.assistant.database.server.Server
+import it.bereadysoftware.assistant.database.server.ServerType
 import kotlinx.coroutines.flow.StateFlow
 
 interface ServerManager {

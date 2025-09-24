@@ -1,7 +1,7 @@
 
 import com.android.build.api.dsl.ApplicationExtension
-import it.bereadysoftware.assistant.android.androidConfig
-import it.bereadysoftware.assistant.android.getPluginId
+import it.bereadysoftware.assistant.androidConfig
+import it.bereadysoftware.assistant.getPluginId
 import java.io.File
 import org.gradle.api.Plugin
 import org.gradle.api.Project

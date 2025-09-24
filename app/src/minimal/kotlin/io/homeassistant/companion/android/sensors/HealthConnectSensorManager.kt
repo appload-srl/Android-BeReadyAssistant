@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.sensors
+package it.bereadysoftware.assistantsensors
 
 import android.content.Context
 import android.content.Intent
 import androidx.activity.result.contract.ActivityResultContract
-import it.bereadysoftware.assistant.android.common.R
-import it.bereadysoftware.assistant.android.common.sensors.SensorManager
+import it.bereadysoftware.assistant.common.R
+import it.bereadysoftware.assistant.common.sensors.SensorManager
 
 class HealthConnectSensorManager : SensorManager {
     companion object {

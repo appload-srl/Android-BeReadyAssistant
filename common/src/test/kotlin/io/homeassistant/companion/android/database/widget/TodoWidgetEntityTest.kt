@@ -1,8 +1,8 @@
-package it.bereadysoftware.assistant.android.database.widget
+package it.bereadysoftware.assistant.database.widget
 
-import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity.LastUpdateData
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity.TodoItem
+import it.bereadysoftware.assistant.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.database.widget.TodoWidgetEntity.LastUpdateData
+import it.bereadysoftware.assistant.database.widget.TodoWidgetEntity.TodoItem
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue

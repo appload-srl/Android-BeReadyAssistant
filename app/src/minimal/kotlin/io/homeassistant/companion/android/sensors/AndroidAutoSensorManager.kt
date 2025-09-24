@@ -1,8 +1,8 @@
-package it.bereadysoftware.assistant.android.sensors
+package it.bereadysoftware.assistantsensors
 
 import android.content.Context
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.sensors.SensorManager
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.sensors.SensorManager
 
 class AndroidAutoSensorManager : SensorManager {
 

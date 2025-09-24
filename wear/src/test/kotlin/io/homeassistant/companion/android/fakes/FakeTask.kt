@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.fakes
+package it.bereadysoftware.assistantfakes
 
 import android.app.Activity
 import com.google.android.gms.tasks.OnFailureListener

@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.util.compose.media.player
+package it.bereadysoftware.assistant.util.compose.media.player
 
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
@@ -7,6 +7,8 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.android.tools.screenshot.PreviewTest
+import it.bereadysoftware.assistant.util.compose.media.player.FakePlayer
+import it.bereadysoftware.assistant.util.compose.media.player.HAMediaPlayer
 import kotlin.time.Duration.Companion.hours
 
 class HAMediaPlayerScreenshotTest {

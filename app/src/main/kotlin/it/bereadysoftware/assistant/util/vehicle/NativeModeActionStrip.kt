@@ -1,0 +1,34 @@
+package it.bereadysoftware.assistant.util.vehicle
+
+import android.content.Intent
+import androidx.car.app.CarContext
+import androidx.car.app.model.Action
+import it.bereadysoftware.assistant.common.R
+import it.bereadysoftware.assistant.common.util.isAutomotive
+import it.bereadysoftware.assistant.launch.LaunchActivity
+import timber.log.Timber
+
+fun nativeModeAction(carContext: CarContext): Action {
+    return Action.Builder()
+        .setTitle(carContext.getString(R.string.aa_launch_native))
+        .setOnClickListener {
+            startNativeActivity(carContext)
+        }.build()
+}
+
+fun startNativeActivity(carContext: CarContext) {
+    Timber.i("Starting login activity")
+    with(carContext) {
+        startActivity(
+            Intent(
+                carContext,
+                LaunchActivity::class.java,
+            ).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK
+            },
+        )
+        if (carContext.isAutomotive()) {
+            finishCarApp()
+        }
+    }
+}

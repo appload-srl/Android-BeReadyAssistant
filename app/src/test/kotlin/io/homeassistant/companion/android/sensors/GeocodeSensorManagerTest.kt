@@ -1,8 +1,9 @@
-package it.bereadysoftware.assistant.android.sensors
+package it.bereadysoftware.assistantsensors
 
 import android.location.Location
 import io.mockk.every
 import io.mockk.mockk
+import it.bereadysoftware.assistant.sensors.isStillValid
 import kotlin.time.Clock
 import kotlin.time.Duration.Companion.days
 import kotlin.time.Duration.Companion.minutes

@@ -1,63 +1,63 @@
 {
-  "project_info": {
-    "project_number": "project_number",
-    "firebase_url": "firebase_url",
-    "project_id": "project_id",
-    "storage_bucket": "storage_bucket"
-  },
-  "client": [
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android"
-        }
-      },
-      "api_key": [
-        {
-          "current_key": "current_key"
-        }
-      ]
+    "project_info": {
+        "project_number": "project_number",
+        "firebase_url": "firebase_url",
+        "project_id": "project_id",
+        "storage_bucket": "storage_bucket"
     },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android.debug"
-        }
-      },
-      "api_key": [
+    "client": [
         {
-          "current_key": "current_key"
-        }
-      ]
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.android.minimal"
-        }
-      },
-      "api_key": [
+            "client_info": {
+                "mobilesdk_app_id": "mobilesdk_app_id",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant"
+                }
+            },
+            "api_key": [
+                {
+                    "current_key": "current_key"
+                }
+            ]
+        },
         {
-          "current_key": "current_key"
-        }
-      ]
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "mobilesdk_app_id",
-        "android_client_info": {
-          "package_name": "it.bereadysoftware.assistant.minimal.debug"
-        }
-      },
-      "api_key": [
+            "client_info": {
+                "mobilesdk_app_id": "mobilesdk_app_id",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.debug"
+                }
+            },
+            "api_key": [
+                {
+                    "current_key": "current_key"
+                }
+            ]
+        },
         {
-          "current_key": "current_key"
+            "client_info": {
+                "mobilesdk_app_id": "mobilesdk_app_id",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.minimal"
+                }
+            },
+            "api_key": [
+                {
+                    "current_key": "current_key"
+                }
+            ]
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "mobilesdk_app_id",
+                "android_client_info": {
+                    "package_name": "it.bereadysoftware.assistant.minimal.debug"
+                }
+            },
+            "api_key": [
+                {
+                    "current_key": "current_key"
+                }
+            ]
         }
-      ]
-    }
-  ],
-  "configuration_version": "1"
+    ],
+    "configuration_version": "1"
 }

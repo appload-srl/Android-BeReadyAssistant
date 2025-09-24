@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.settings.views
+package it.bereadysoftware.assistantsettings.views
 
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Spacer
@@ -10,6 +10,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.android.tools.screenshot.PreviewTest
 import com.mikepenz.iconics.typeface.library.community.material.CommunityMaterial
+import it.bereadysoftware.assistant.settings.views.SettingsRow
 
 class SettingsRowScreenshotTest {
 

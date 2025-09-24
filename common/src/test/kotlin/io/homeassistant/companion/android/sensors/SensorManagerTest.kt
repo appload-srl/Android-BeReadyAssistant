@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.sensors
+package it.bereadysoftware.assistantsensors
 
 import android.content.Context
 import io.mockk.coEvery
@@ -7,11 +7,11 @@ import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkObject
 import io.mockk.slot
-import it.bereadysoftware.assistant.android.common.sensors.SensorManager
-import it.bereadysoftware.assistant.android.database.AppDatabase
-import it.bereadysoftware.assistant.android.database.sensor.Attribute
-import it.bereadysoftware.assistant.android.database.sensor.Sensor
-import it.bereadysoftware.assistant.android.database.sensor.SensorDao
+import it.bereadysoftware.assistant.common.sensors.SensorManager
+import it.bereadysoftware.assistant.database.AppDatabase
+import it.bereadysoftware.assistant.database.sensor.Attribute
+import it.bereadysoftware.assistant.database.sensor.Sensor
+import it.bereadysoftware.assistant.database.sensor.SensorDao
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test

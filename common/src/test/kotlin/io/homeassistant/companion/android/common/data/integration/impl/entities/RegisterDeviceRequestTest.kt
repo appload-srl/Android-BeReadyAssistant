@@ -1,9 +1,9 @@
-package it.bereadysoftware.assistant.android.common.data.integration.impl.entities
+package it.bereadysoftware.assistant.common.data.integration.impl.entities
 
-import it.bereadysoftware.assistant.android.common.util.AppVersion
-import it.bereadysoftware.assistant.android.common.util.MessagingToken
-import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.common.util.AppVersion
+import it.bereadysoftware.assistant.common.util.MessagingToken
+import it.bereadysoftware.assistant.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test

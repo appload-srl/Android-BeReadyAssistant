@@ -1,2 +1,2 @@
 json_key_file("app/playStorePublishServiceCredentialsFile.json")
-package_name("it.bereadysoftware.assistant.android")
+package_name("it.bereadysoftware.assistant")

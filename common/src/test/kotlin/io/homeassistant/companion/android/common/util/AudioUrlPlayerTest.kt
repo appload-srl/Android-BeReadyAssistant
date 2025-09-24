@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.common.util
+package it.bereadysoftware.assistant.common.util
 
 import android.media.AudioAttributes
 import android.media.AudioManager

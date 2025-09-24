@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.common.util
+package it.bereadysoftware.assistant.common.util
 
 import java.time.LocalDateTime
 import kotlinx.serialization.Serializable

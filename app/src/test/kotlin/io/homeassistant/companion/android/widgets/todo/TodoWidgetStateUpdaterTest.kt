@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.widgets.todo
+package it.bereadysoftware.assistantwidgets.todo
 
 import app.cash.turbine.TurbineTestContext
 import app.cash.turbine.test
@@ -7,13 +7,17 @@ import io.mockk.coJustAwait
 import io.mockk.coJustRun
 import io.mockk.coVerify
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.common.data.integration.Entity
-import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.data.websocket.WebSocketRepository
-import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.GetTodosResponse
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetDao
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.data.websocket.WebSocketRepository
+import it.bereadysoftware.assistant.common.data.websocket.impl.entities.GetTodosResponse
+import it.bereadysoftware.assistant.database.widget.TodoWidgetDao
+import it.bereadysoftware.assistant.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.widgets.todo.EmptyTodoState
+import it.bereadysoftware.assistant.widgets.todo.TodoState
+import it.bereadysoftware.assistant.widgets.todo.TodoStateWithData
+import it.bereadysoftware.assistant.widgets.todo.TodoWidgetStateUpdater
 import kotlinx.coroutines.channels.ProducerScope
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.delay

@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.onboarding.welcome.navigation
+package it.bereadysoftware.assistant.onboarding.welcome.navigation
 
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.compose.composable
-import it.bereadysoftware.assistant.android.onboarding.welcome.WelcomeScreen
+import it.bereadysoftware.assistant.onboarding.welcome.WelcomeScreen
 import kotlinx.serialization.Serializable
 
 @Serializable

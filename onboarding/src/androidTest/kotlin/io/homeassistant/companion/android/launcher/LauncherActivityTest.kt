@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.launcher
+package it.bereadysoftware.assistantlauncher
 
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import dagger.hilt.android.testing.HiltAndroidRule

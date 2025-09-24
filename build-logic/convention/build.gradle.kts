@@ -6,7 +6,7 @@ plugins {
     alias(libs.plugins.ktlint)
 }
 
-group = "it.bereadysoftware.assistant.android.buildlogic"
+group = "it.bereadysoftware.assistant.buildlogic"
 
 allprojects {
     apply(plugin = rootProject.libs.plugins.ktlint.get().pluginId)

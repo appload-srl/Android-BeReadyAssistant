@@ -42,7 +42,7 @@
     </queries>
 
     <application
-        android:name="it.bereadysoftware.assistant.android.HomeAssistantApplication" >
+        android:name="it.bereadysoftware.assistant.HomeAssistantApplication" >
         <meta-data android:name="io.sentry.auto-init" android:value="false" />
         <meta-data android:name="io.sentry.release" android:value="${sentryRelease}" />
         <meta-data android:name="io.sentry.dsn" android:value="${sentryDsn}" />
@@ -122,7 +122,7 @@
             android:name="com.google.android.gms.car.application"
             android:resource="@xml/automotive_app_desc"/>
         <service
-            android:name=".vehicle.HaCarAppService"
+            android:name="it.bereadysoftware.assistant.vehicle.HaCarAppService"
             android:intentMatchingFlags="allowNullAction"
             android:exported="true"
             tools:ignore="ExportedService,NewApi">

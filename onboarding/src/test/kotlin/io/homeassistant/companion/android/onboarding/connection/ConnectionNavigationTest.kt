@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.connection
+package it.bereadysoftware.assistant.onboarding.connection
 
 import android.net.Uri
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -7,11 +7,13 @@ import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
 import io.mockk.every
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.onboarding.connection.navigation.HandleConnectionNavigationEvents
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit4Rule
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionNavigationEvent
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionViewModel
+import it.bereadysoftware.assistant.onboarding.connection.navigation.HandleConnectionNavigationEvents
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit4Rule
+import it.bereadysoftware.assistantHiltComponentActivity
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.test.runTest
 import org.junit.Before

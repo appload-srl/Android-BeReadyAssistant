@@ -1,6 +1,6 @@
-package it.bereadysoftware.assistant.android.widgets.todo
+package it.bereadysoftware.assistantwidgets.todo
 
-import it.bereadysoftware.assistant.android.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.data.integration.Entity
 import java.time.LocalDateTime
 
 internal fun fakeServerEntity(entityId: String, friendlyName: String? = null): Entity {

@@ -1,11 +1,11 @@
-package it.bereadysoftware.assistant.android.common.data.prefs
+package it.bereadysoftware.assistant.common.data.prefs
 
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.common.data.LocalStorage
-import it.bereadysoftware.assistant.android.common.util.GestureAction
-import it.bereadysoftware.assistant.android.common.util.HAGesture
+import it.bereadysoftware.assistant.common.data.LocalStorage
+import it.bereadysoftware.assistant.common.util.GestureAction
+import it.bereadysoftware.assistant.common.util.HAGesture
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.BeforeEach

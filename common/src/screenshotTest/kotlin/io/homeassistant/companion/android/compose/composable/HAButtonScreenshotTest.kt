@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.compose.composable
+package it.bereadysoftware.assistantcompose.composable
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.runtime.Composable
@@ -6,11 +6,11 @@ import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.tooling.preview.PreviewParameter
 import androidx.compose.ui.tooling.preview.PreviewParameterProvider
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.composable.ButtonVariant
-import it.bereadysoftware.assistant.android.common.compose.composable.HAAccentButton
-import it.bereadysoftware.assistant.android.common.compose.composable.HAFilledButton
-import it.bereadysoftware.assistant.android.common.compose.composable.HAPlainButton
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.common.compose.composable.ButtonVariant
+import it.bereadysoftware.assistant.common.compose.composable.HAAccentButton
+import it.bereadysoftware.assistant.common.compose.composable.HAFilledButton
+import it.bereadysoftware.assistant.common.compose.composable.HAPlainButton
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
 
 private class VariantProvider : PreviewParameterProvider<ButtonVariant> {
     override val values: Sequence<ButtonVariant> = ButtonVariant.entries.asSequence()

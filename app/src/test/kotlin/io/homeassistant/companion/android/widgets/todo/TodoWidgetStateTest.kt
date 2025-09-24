@@ -1,8 +1,10 @@
-package it.bereadysoftware.assistant.android.widgets.todo
+package it.bereadysoftware.assistantwidgets.todo
 
-import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.COMPLETED_STATUS
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
-import it.bereadysoftware.assistant.android.database.widget.WidgetBackgroundType
+import it.bereadysoftware.assistant.common.data.websocket.impl.entities.GetTodosResponse.TodoItem.Companion.COMPLETED_STATUS
+import it.bereadysoftware.assistant.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.database.widget.WidgetBackgroundType
+import it.bereadysoftware.assistant.widgets.todo.TodoItemState
+import it.bereadysoftware.assistant.widgets.todo.TodoStateWithData
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue
@@ -116,7 +118,10 @@ class TodoWidgetStateTest {
             serverId = 1,
             listEntityId = "41",
             listName = "home",
-            todoItems = listOf(TodoItemState(uid = "Test", name = "Test", done = false), TodoItemState(uid = "Test", name = "Test", done = true)),
+            todoItems = listOf(
+                TodoItemState(uid = "Test", name = "Test", done = false),
+                TodoItemState(uid = "Test", name = "Test", done = true),
+            ),
             outOfSync = false,
             showComplete = true,
         )
@@ -133,7 +138,10 @@ class TodoWidgetStateTest {
             serverId = 1,
             listEntityId = "41",
             listName = "home",
-            todoItems = listOf(TodoItemState(uid = "Test", name = "Test", done = true), TodoItemState(uid = "Test", name = "Test", done = true)),
+            todoItems = listOf(
+                TodoItemState(uid = "Test", name = "Test", done = true),
+                TodoItemState(uid = "Test", name = "Test", done = true),
+            ),
             outOfSync = false,
             showComplete = true,
         )

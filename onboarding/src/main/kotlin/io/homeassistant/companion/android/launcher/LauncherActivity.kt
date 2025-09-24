@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.launcher
+package it.bereadysoftware.assistantlauncher
 
 import android.os.Bundle
 import androidx.activity.compose.setContent
@@ -9,11 +9,11 @@ import androidx.compose.runtime.produceState
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.navigation.compose.rememberNavController
 import dagger.hilt.android.AndroidEntryPoint
-import it.bereadysoftware.assistant.android.HAStartDestinationRoute
-import it.bereadysoftware.assistant.android.common.compose.theme.HATheme
-import it.bereadysoftware.assistant.android.compose.HAApp
-import it.bereadysoftware.assistant.android.frontend.navigation.FrontendRoute
-import it.bereadysoftware.assistant.android.onboarding.OnboardingRoute
+import it.bereadysoftware.assistant.HAStartDestinationRoute
+import it.bereadysoftware.assistant.common.compose.theme.HATheme
+import it.bereadysoftware.assistant.compose.HAApp
+import it.bereadysoftware.assistant.onboarding.OnboardingRoute
+import it.bereadysoftware.assistantfrontend.navigation.FrontendRoute
 import kotlinx.coroutines.flow.first
 
 /**

@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.fakes
+package it.bereadysoftware.assistantfakes
 
 import java.net.InetAddress
 import okhttp3.Dns

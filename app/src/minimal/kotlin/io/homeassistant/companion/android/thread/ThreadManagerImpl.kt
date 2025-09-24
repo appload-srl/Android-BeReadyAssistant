@@ -1,9 +1,9 @@
-package it.bereadysoftware.assistant.android.thread
+package it.bereadysoftware.assistantthread
 
 import android.content.Context
 import android.content.IntentSender
 import androidx.activity.result.ActivityResult
-import it.bereadysoftware.assistant.android.common.data.websocket.impl.entities.ThreadDatasetResponse
+import it.bereadysoftware.assistant.common.data.websocket.impl.entities.ThreadDatasetResponse
 import javax.inject.Inject
 import kotlinx.coroutines.CoroutineScope
 

@@ -1,13 +1,13 @@
-package it.bereadysoftware.assistant.android.settings.gestures
+package it.bereadysoftware.assistantsettings.gestures
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.util.GestureAction
-import it.bereadysoftware.assistant.android.common.util.HAGesture
-import it.bereadysoftware.assistant.android.settings.gestures.views.GestureActionsView
-import it.bereadysoftware.assistant.android.settings.gestures.views.GesturesListView
-import it.bereadysoftware.assistant.android.util.compose.HomeAssistantAppTheme
+import it.bereadysoftware.assistant.common.util.GestureAction
+import it.bereadysoftware.assistant.common.util.HAGesture
+import it.bereadysoftware.assistant.settings.gestures.views.GestureActionsView
+import it.bereadysoftware.assistant.settings.gestures.views.GesturesListView
+import it.bereadysoftware.assistant.util.compose.HomeAssistantAppTheme
 
 class GesturesFragmentScreenshotTest {
 

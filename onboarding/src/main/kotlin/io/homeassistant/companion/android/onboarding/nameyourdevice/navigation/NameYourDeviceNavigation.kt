@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation
+package it.bereadysoftware.assistant.onboarding.nameyourdevice.navigation
 
 import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.Composable
@@ -9,9 +9,9 @@ import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.compose.composable
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.NameYourDeviceNavigationEvent
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.NameYourDeviceScreen
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.NameYourDeviceViewModel
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceNavigationEvent
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceScreen
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceViewModel
 import kotlinx.serialization.Serializable
 
 @Serializable

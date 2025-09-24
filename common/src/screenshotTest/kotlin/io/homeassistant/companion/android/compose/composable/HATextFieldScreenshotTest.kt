@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.compose.composable
+package it.bereadysoftware.assistantcompose.composable
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -16,9 +16,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.composable.HATextField
-import it.bereadysoftware.assistant.android.common.compose.theme.HASpacing
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.common.compose.composable.HATextField
+import it.bereadysoftware.assistant.common.compose.theme.HASpacing
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
 
 class HATextFieldScreenshotTest {
 

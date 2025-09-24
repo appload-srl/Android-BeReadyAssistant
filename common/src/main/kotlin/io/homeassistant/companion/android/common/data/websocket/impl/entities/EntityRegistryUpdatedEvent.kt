@@ -1,6 +1,6 @@
-package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.common.data.websocket.impl.entities
 
-import it.bereadysoftware.assistant.android.common.util.MapAnySerializer
+import it.bereadysoftware.assistant.common.util.MapAnySerializer
 import kotlinx.serialization.Polymorphic
 import kotlinx.serialization.Serializable
 

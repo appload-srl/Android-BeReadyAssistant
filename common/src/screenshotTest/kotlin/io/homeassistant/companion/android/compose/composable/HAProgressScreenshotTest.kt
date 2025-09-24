@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.compose.composable
+package it.bereadysoftware.assistantcompose.composable
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -6,9 +6,9 @@ import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.tooling.preview.PreviewParameter
 import androidx.compose.ui.tooling.preview.PreviewParameterProvider
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.composable.HALoading
-import it.bereadysoftware.assistant.android.common.compose.composable.HAProgress
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.common.compose.composable.HALoading
+import it.bereadysoftware.assistant.common.compose.composable.HAProgress
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
 
 private class ProgressProvider : PreviewParameterProvider<Float> {
     override val values: Sequence<Float> = sequenceOf(0f, 0.3f, 0.5f, 1f)

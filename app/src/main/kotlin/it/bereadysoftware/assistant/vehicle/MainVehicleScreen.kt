@@ -1,0 +1,221 @@
+package it.bereadysoftware.assistant.vehicle
+
+import android.os.Build
+import androidx.annotation.RequiresApi
+import androidx.car.app.CarContext
+import androidx.car.app.model.Action
+import androidx.car.app.model.ActionStrip
+import androidx.car.app.model.CarColor
+import androidx.car.app.model.CarIcon
+import androidx.car.app.model.GridTemplate
+import androidx.car.app.model.ItemList
+import androidx.car.app.model.Template
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import com.mikepenz.iconics.IconicsDrawable
+import com.mikepenz.iconics.typeface.library.community.material.CommunityMaterial
+import com.mikepenz.iconics.utils.sizeDp
+import com.mikepenz.iconics.utils.toAndroidIconCompat
+import it.bereadysoftware.assistant.BuildConfig
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.data.authentication.SessionState
+import it.bereadysoftware.assistant.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.data.integration.domain
+import it.bereadysoftware.assistant.common.data.prefs.PrefsRepository
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.data.websocket.impl.entities.EntityRegistryResponse
+import it.bereadysoftware.assistant.common.util.isAutomotive
+import it.bereadysoftware.assistant.sensors.SensorReceiver
+import it.bereadysoftware.assistant.util.vehicle.SUPPORTED_DOMAINS
+import it.bereadysoftware.assistant.util.vehicle.getChangeServerGridItem
+import it.bereadysoftware.assistant.util.vehicle.getDomainList
+import it.bereadysoftware.assistant.util.vehicle.getNavigationGridItem
+import it.bereadysoftware.assistant.util.vehicle.nativeModeAction
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.launch
+
+@RequiresApi(Build.VERSION_CODES.O)
+class MainVehicleScreen(
+    carContext: CarContext,
+    val serverManager: ServerManager,
+    private val serverId: StateFlow<Int>,
+    private val allEntities: Flow<Map<String, Entity>>,
+    private val prefsRepository: PrefsRepository,
+    private val onChangeServer: (Int) -> Unit,
+    private val onRefresh: () -> Unit,
+) : BaseVehicleScreen(carContext) {
+
+    private var favoritesEntities: List<Entity> = listOf()
+    private var entityRegistry: List<EntityRegistryResponse>? = null
+    private var favoritesList = emptyList<String>()
+    private var isLoggedIn: Boolean? = null
+    private val domains = mutableSetOf<String>()
+    private var domainsJob: Job? = null
+    private var domainsAdded = false
+    private var domainsAddedFor: Int? = null
+
+    private val isAutomotive get() = carContext.isAutomotive()
+
+    init {
+        lifecycleScope.launch {
+            lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                favoritesList = prefsRepository.getAutoFavorites()
+                isLoggedIn = serverManager.isRegistered() &&
+                    serverManager.authenticationRepository()
+                        .getSessionState() == SessionState.CONNECTED
+                invalidate()
+                while (isLoggedIn != true) {
+                    delay(1000)
+                    isLoggedIn = serverManager.isRegistered() &&
+                        serverManager.authenticationRepository()
+                            .getSessionState() == SessionState.CONNECTED
+                    invalidate()
+                }
+                serverId.collect { server ->
+                    if (domainsAddedFor != server) {
+                        domainsAdded = false
+                        domainsAddedFor = server
+                        invalidate() // Show loading state
+                        entityRegistry = serverManager.webSocketRepository(server).getEntityRegistry()
+                    }
+
+                    if (domainsJob?.isActive == true) domainsJob?.cancel()
+                    domainsJob = launch {
+                        allEntities.collect { entities ->
+                            val newDomains = entities.values
+                                .map { it.domain }
+                                .distinct()
+                                .filter { it in SUPPORTED_DOMAINS }
+                                .toSet()
+                            var invalidate = newDomains.size != domains.size || newDomains != domains || !domainsAdded
+                            domains.clear()
+                            domains.addAll(newDomains)
+                            domainsAdded = true
+
+                            val newFavorites = getFavoritesList(entities)
+                            invalidate =
+                                invalidate ||
+                                newFavorites.size != favoritesEntities.size ||
+                                newFavorites.toSet() != favoritesEntities.toSet()
+                            favoritesEntities = newFavorites
+
+                            if (invalidate) invalidate()
+                        }
+                    }
+                }
+            }
+        }
+        lifecycleScope.launch {
+            lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+                SensorReceiver.Companion.updateAllSensors(carContext)
+            }
+        }
+    }
+
+    override fun onDrivingOptimizedChanged(newState: Boolean) {
+        invalidate()
+    }
+
+    override fun onGetTemplate(): Template {
+        if (isLoggedIn != true) {
+            return GridTemplate.Builder().apply {
+                setTitle(carContext.getString(commonR.string.app_name))
+                setHeaderAction(Action.APP_ICON)
+                setLoading(true)
+            }.build()
+        }
+        val serverHasFavorites = favoritesList.any { it.split("-")[0].toIntOrNull() == serverId.value }
+        val listBuilder = if (serverHasFavorites) {
+            EntityGridVehicleScreen(
+                carContext,
+                serverManager,
+                serverId,
+                prefsRepository,
+                { serverManager.integrationRepository(serverId.value) },
+                carContext.getString(commonR.string.favorites),
+                entityRegistry,
+                domains,
+                flowOf(),
+                allEntities,
+            ) { onChangeServer(it) }.getEntityGridItems(favoritesEntities)
+        } else {
+            var builder = ItemList.Builder()
+            if (domains.isNotEmpty() && domainsAdded) {
+                builder = getDomainList(
+                    domains,
+                    carContext,
+                    screenManager,
+                    serverManager,
+                    serverId,
+                    prefsRepository,
+                    allEntities,
+                    entityRegistry,
+                    lifecycleScope,
+                )
+            }
+
+            builder.addItem(
+                getNavigationGridItem(
+                    carContext,
+                    screenManager,
+                    { serverManager.integrationRepository(serverId.value) },
+                    allEntities,
+                    entityRegistry,
+                ).build(),
+            )
+
+            if (serverManager.defaultServers.size > 1) {
+                builder.addItem(
+                    getChangeServerGridItem(
+                        carContext,
+                        screenManager,
+                        serverManager,
+                        serverId,
+                    ) { onChangeServer(it) }.build(),
+                )
+            }
+            builder
+        }
+        val refreshAction = Action.Builder()
+            .setIcon(
+                CarIcon.Builder(
+                    IconicsDrawable(carContext, CommunityMaterial.Icon3.cmd_refresh).apply {
+                        sizeDp = 64
+                    }.toAndroidIconCompat(),
+                )
+                    .setTint(CarColor.DEFAULT)
+                    .build(),
+            )
+            .setOnClickListener {
+                onRefresh()
+            }.build()
+
+        val actionStripBuilder = ActionStrip.Builder()
+        if (isAutomotive && !isDrivingOptimized && BuildConfig.FLAVOR != "full") {
+            actionStripBuilder.addAction(nativeModeAction(carContext))
+        }
+        actionStripBuilder.addAction(refreshAction)
+
+        return GridTemplate.Builder().apply {
+            setTitle(carContext.getString(commonR.string.app_name))
+            setHeaderAction(Action.APP_ICON)
+            setActionStrip(actionStripBuilder.build())
+            if (!domainsAdded) {
+                setLoading(true)
+            } else {
+                setLoading(false)
+                setSingleList(listBuilder.build())
+            }
+        }.build()
+    }
+
+    private fun getFavoritesList(entities: Map<String, Entity>): List<Entity> {
+        return entities.values.filter { entity -> favoritesList.contains("${serverId.value}-${entity.entityId}") }
+            .sortedBy { entity -> favoritesList.indexOf("${serverId.value}-${entity.entityId}") }
+    }
+}

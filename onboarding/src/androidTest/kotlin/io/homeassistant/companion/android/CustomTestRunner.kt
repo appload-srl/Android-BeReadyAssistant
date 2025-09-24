@@ -1,8 +1,9 @@
-package it.bereadysoftware.assistant.android
+package io.homeassistant.companion.android
 
 import android.app.Application
 import android.content.Context
 import androidx.test.runner.AndroidJUnitRunner
+import kotlin.jvm.java
 
 /**
  * A custom runner to set up the instrumented application class for tests.

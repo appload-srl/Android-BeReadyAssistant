@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.util
+package it.bereadysoftware.assistant.util
 
 import android.app.Activity
 import android.content.Context
@@ -11,7 +11,7 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.annotation.RequiresApi
 import androidx.annotation.VisibleForTesting
-import it.bereadysoftware.assistant.android.common.data.keychain.KeyChainRepository
+import it.bereadysoftware.assistant.common.data.keychain.KeyChainRepository
 import java.lang.ref.WeakReference
 import java.security.PrivateKey
 import java.security.cert.CertificateException

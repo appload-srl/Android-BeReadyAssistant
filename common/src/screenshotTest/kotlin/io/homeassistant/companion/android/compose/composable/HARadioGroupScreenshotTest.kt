@@ -1,13 +1,13 @@
-package it.bereadysoftware.assistant.android.compose.composable
+package it.bereadysoftware.assistantcompose.composable
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.composable.HARadioGroup
-import it.bereadysoftware.assistant.android.common.compose.composable.RadioOption
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.common.compose.composable.HARadioGroup
+import it.bereadysoftware.assistant.common.compose.composable.RadioOption
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
 
 class HARadioGroupScreenshotTest {
 

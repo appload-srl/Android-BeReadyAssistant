@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.onboarding.serverdiscovery
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
@@ -11,13 +11,19 @@ import androidx.compose.ui.test.performScrollTo
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
-import it.bereadysoftware.assistant.android.compose.assertAlpha
-import it.bereadysoftware.assistant.android.onboarding.R
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.onboarding.R
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.DiscoveryState
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.NoServerFound
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscovered
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscoveryScreen
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServersDiscovered
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.Started
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.stringResource
+import it.bereadysoftware.assistantHiltComponentActivity
+import it.bereadysoftware.assistantcompose.assertAlpha
 import java.net.URL
 import org.junit.Before
 import org.junit.Rule

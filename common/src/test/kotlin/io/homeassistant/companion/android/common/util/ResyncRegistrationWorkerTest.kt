@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.common.util
+package it.bereadysoftware.assistant.common.util
 
 import android.content.Context
 import androidx.work.ListenableWorker
@@ -8,13 +8,13 @@ import io.mockk.coVerify
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
-import it.bereadysoftware.assistant.android.common.data.integration.DeviceRegistration
-import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.data.websocket.WebSocketRepository
-import it.bereadysoftware.assistant.android.common.util.ResyncRegistrationWorker.Companion.ResyncRegistrationWorkerEntryPoint
-import it.bereadysoftware.assistant.android.database.server.Server
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.common.data.integration.DeviceRegistration
+import it.bereadysoftware.assistant.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.data.websocket.WebSocketRepository
+import it.bereadysoftware.assistant.common.util.ResyncRegistrationWorker.Companion.ResyncRegistrationWorkerEntryPoint
+import it.bereadysoftware.assistant.database.server.Server
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.BeforeEach

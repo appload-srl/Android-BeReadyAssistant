@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.widgets.todo
+package it.bereadysoftware.assistantwidgets.todo
 
 import androidx.glance.appwidget.testing.unit.GlanceAppWidgetUnitTest
 import androidx.glance.appwidget.testing.unit.assertIsChecked
@@ -10,8 +10,13 @@ import androidx.glance.testing.unit.assertHasNoClickAction
 import androidx.glance.testing.unit.hasContentDescriptionEqualTo
 import androidx.glance.testing.unit.hasTestTag
 import androidx.glance.testing.unit.hasTextEqualTo
-import it.bereadysoftware.assistant.android.common.R
-import it.bereadysoftware.assistant.android.database.widget.WidgetBackgroundType
+import it.bereadysoftware.assistant.common.R
+import it.bereadysoftware.assistant.database.widget.WidgetBackgroundType
+import it.bereadysoftware.assistant.widgets.todo.EmptyTodoState
+import it.bereadysoftware.assistant.widgets.todo.LoadingTodoState
+import it.bereadysoftware.assistant.widgets.todo.ScreenForState
+import it.bereadysoftware.assistant.widgets.todo.TodoItemState
+import it.bereadysoftware.assistant.widgets.todo.TodoStateWithData
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner

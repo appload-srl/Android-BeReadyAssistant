@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.common.util
+package it.bereadysoftware.assistant.common.util
 
 import org.junit.jupiter.api.AfterEach
 import org.junit.jupiter.api.Assertions.assertEquals

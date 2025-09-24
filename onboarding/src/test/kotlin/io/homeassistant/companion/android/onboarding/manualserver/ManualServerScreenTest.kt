@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.manualserver
+package it.bereadysoftware.assistant.onboarding.manualserver
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
@@ -14,11 +14,11 @@ import androidx.compose.ui.test.performTextInput
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.onboarding.R
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.onboarding.R
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.stringResource
+import it.bereadysoftware.assistantHiltComponentActivity
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test

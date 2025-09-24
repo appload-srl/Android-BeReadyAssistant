@@ -1,6 +1,6 @@
-package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.common.data.websocket.impl.entities
 
-import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.common.util.kotlinJsonMapper
 import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive

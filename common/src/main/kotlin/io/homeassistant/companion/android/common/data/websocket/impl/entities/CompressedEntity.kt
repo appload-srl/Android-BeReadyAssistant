@@ -1,9 +1,9 @@
 @file:OptIn(ExperimentalSerializationApi::class)
 
-package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.common.data.websocket.impl.entities
 
-import it.bereadysoftware.assistant.android.common.data.integration.Entity
-import it.bereadysoftware.assistant.android.common.util.MapAnySerializer
+import it.bereadysoftware.assistant.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.util.MapAnySerializer
 import java.time.LocalDateTime
 import java.time.ZoneOffset
 import kotlin.math.round

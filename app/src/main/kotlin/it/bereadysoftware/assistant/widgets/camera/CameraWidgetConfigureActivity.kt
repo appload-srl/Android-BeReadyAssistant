@@ -1,0 +1,194 @@
+package it.bereadysoftware.assistant.widgets.camera
+
+import android.R.layout
+import android.appwidget.AppWidgetManager
+import android.os.Build
+import android.os.Bundle
+import android.view.View
+import android.widget.AdapterView
+import android.widget.ArrayAdapter
+import android.widget.AutoCompleteTextView
+import android.widget.Spinner
+import android.widget.Toast
+import androidx.lifecycle.lifecycleScope
+import dagger.hilt.android.AndroidEntryPoint
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.data.integration.domain
+import it.bereadysoftware.assistant.database.widget.CameraWidgetDao
+import it.bereadysoftware.assistant.database.widget.CameraWidgetEntity
+import it.bereadysoftware.assistant.database.widget.WidgetTapAction
+import it.bereadysoftware.assistant.databinding.WidgetCameraConfigureBinding
+import it.bereadysoftware.assistant.settings.widgets.ManageWidgetsViewModel
+import it.bereadysoftware.assistant.util.applySafeDrawingInsets
+import it.bereadysoftware.assistant.widgets.BaseWidgetConfigureActivity
+import it.bereadysoftware.assistant.widgets.common.SingleItemArrayAdapter
+import kotlinx.coroutines.launch
+import timber.log.Timber
+
+@AndroidEntryPoint
+class CameraWidgetConfigureActivity : BaseWidgetConfigureActivity<CameraWidgetEntity, CameraWidgetDao>() {
+    private lateinit var binding: WidgetCameraConfigureBinding
+
+    override val serverSelect: View
+        get() = binding.serverSelect
+
+    override val serverSelectList: Spinner
+        get() = binding.serverSelectList
+
+    private var requestLauncherSetup = false
+
+    private var entities = mutableMapOf<Int, List<Entity>>()
+    private var selectedEntity: Entity? = null
+
+    private var entityAdapter: SingleItemArrayAdapter<Entity>? = null
+
+    public override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        // Set the result to CANCELED.  This will cause the widget host to cancel
+        // out of the widget placement if the user presses the back button.
+        setResult(RESULT_CANCELED)
+
+        binding = WidgetCameraConfigureBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        binding.root.applySafeDrawingInsets()
+
+        binding.addButton.setOnClickListener {
+            if (requestLauncherSetup) {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && isValidServerId() && selectedEntity != null) {
+                    lifecycleScope.launch {
+                        requestWidgetCreation()
+                    }
+                } else {
+                    showAddWidgetError()
+                }
+            } else {
+                lifecycleScope.launch {
+                    updateWidget()
+                }
+            }
+        }
+
+        // Find the widget id from the intent.
+        val intent = intent
+        val extras = intent.extras
+        if (extras != null) {
+            appWidgetId = extras.getInt(
+                AppWidgetManager.EXTRA_APPWIDGET_ID,
+                AppWidgetManager.INVALID_APPWIDGET_ID,
+            )
+            requestLauncherSetup = extras.getBoolean(
+                ManageWidgetsViewModel.Companion.CONFIGURE_REQUEST_LAUNCHER,
+                false,
+            )
+        }
+
+        // If this activity was started with an intent without an app widget ID, finish with an error.
+        if (appWidgetId == AppWidgetManager.INVALID_APPWIDGET_ID && !requestLauncherSetup) {
+            finish()
+            return
+        }
+        initTapActionsSpinner()
+
+        lifecycleScope.launch {
+            val cameraWidget = dao.get(appWidgetId)
+            if (cameraWidget != null) {
+                setCurrentTapAction(tapAction = cameraWidget.tapAction)
+                binding.widgetTextConfigEntityId.setText(cameraWidget.entityId)
+                binding.addButton.setText(commonR.string.update_widget)
+                val entity = try {
+                    serverManager.integrationRepository(cameraWidget.serverId).getEntity(cameraWidget.entityId)
+                } catch (e: Exception) {
+                    Timber.e(e, "Unable to get entity information")
+                    Toast.makeText(applicationContext, commonR.string.widget_entity_fetch_error, Toast.LENGTH_LONG)
+                        .show()
+                    null
+                }
+
+                if (entity != null) {
+                    selectedEntity = entity as Entity?
+                }
+            }
+
+            setupServerSelect(cameraWidget?.serverId)
+        }
+
+        entityAdapter = SingleItemArrayAdapter(this) { it?.entityId ?: "" }
+
+        binding.widgetTextConfigEntityId.setAdapter(entityAdapter)
+        binding.widgetTextConfigEntityId.onFocusChangeListener = dropDownOnFocus
+        binding.widgetTextConfigEntityId.onItemClickListener = entityDropDownOnItemClick
+
+        serverManager.defaultServers.forEach { server ->
+            lifecycleScope.launch {
+                try {
+                    val fetchedEntities = serverManager.integrationRepository(server.id).getEntities().orEmpty()
+                        .filter { it.domain == "camera" || it.domain == "image" }
+                    entities[server.id] = fetchedEntities
+                    if (server.id == selectedServerId) setAdapterEntities(server.id)
+                } catch (e: Exception) {
+                    // If entities fail to load, it's okay to pass
+                    // an empty map to the dynamicFieldAdapter
+                    Timber.e(e, "Failed to query entities")
+                }
+            }
+        }
+    }
+
+    override fun onServerSelected(serverId: Int) {
+        selectedEntity = null
+        binding.widgetTextConfigEntityId.setText("")
+        setAdapterEntities(serverId)
+    }
+
+    override suspend fun getPendingDaoEntity(): CameraWidgetEntity {
+        val serverId = checkNotNull(selectedServerId) { "Selected server ID is null" }
+        val entityId = checkNotNull(selectedEntity?.entityId) { "Selected entity is null" }
+
+        return CameraWidgetEntity(
+            id = appWidgetId,
+            serverId = serverId,
+            entityId = entityId,
+            tapAction = if (binding.tapActionList.selectedItemPosition == 0) {
+                WidgetTapAction.REFRESH
+            } else {
+                WidgetTapAction.OPEN
+            },
+        )
+    }
+
+    override val widgetClass: Class<*> = CameraWidget::class.java
+
+    private fun setAdapterEntities(serverId: Int) {
+        entityAdapter?.let { adapter ->
+            adapter.clearAll()
+            if (entities[serverId] != null) {
+                adapter.addAll(entities[serverId].orEmpty().toMutableList())
+                adapter.sort()
+            }
+            runOnUiThread { adapter.notifyDataSetChanged() }
+        }
+    }
+
+    private val dropDownOnFocus = View.OnFocusChangeListener { view, hasFocus ->
+        if (hasFocus && view is AutoCompleteTextView) {
+            view.showDropDown()
+        }
+    }
+
+    private val entityDropDownOnItemClick =
+        AdapterView.OnItemClickListener { parent, _, position, _ ->
+            selectedEntity = parent.getItemAtPosition(position) as Entity?
+        }
+
+    private fun initTapActionsSpinner() {
+        val tapActionValues =
+            listOf(getString(commonR.string.refresh), getString(commonR.string.widget_tap_action_open))
+        binding.tapActionList.adapter = ArrayAdapter(this, layout.simple_spinner_dropdown_item, tapActionValues)
+    }
+
+    private fun setCurrentTapAction(tapAction: WidgetTapAction) {
+        binding.tapActionList.setSelection(if (tapAction == WidgetTapAction.REFRESH) 0 else 1)
+    }
+}

@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.widgets
+package it.bereadysoftware.assistantwidgets
 
 import android.appwidget.AppWidgetManager
 import android.content.Context
@@ -15,13 +15,17 @@ import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
 import io.mockk.verify
-import it.bereadysoftware.assistant.android.common.data.integration.Entity
-import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.util.FailFast
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetDao
-import it.bereadysoftware.assistant.android.database.widget.TodoWidgetEntity
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.common.data.integration.Entity
+import it.bereadysoftware.assistant.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.util.FailFast
+import it.bereadysoftware.assistant.database.widget.TodoWidgetDao
+import it.bereadysoftware.assistant.database.widget.TodoWidgetEntity
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.widgets.ACTION_APPWIDGET_CREATED
+import it.bereadysoftware.assistant.widgets.BaseGlanceEntityWidgetReceiver
+import it.bereadysoftware.assistant.widgets.EXTRA_WIDGET_ENTITY
+import it.bereadysoftware.assistant.widgets.EntitiesPerServer
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.channels.ProducerScope

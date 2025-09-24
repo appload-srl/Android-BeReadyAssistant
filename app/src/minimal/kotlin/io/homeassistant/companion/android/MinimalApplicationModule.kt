@@ -4,8 +4,8 @@ import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
-import it.bereadysoftware.assistant.android.common.util.MessagingToken
-import it.bereadysoftware.assistant.android.common.util.MessagingTokenProvider
+import it.bereadysoftware.assistant.common.util.MessagingToken
+import it.bereadysoftware.assistant.common.util.MessagingTokenProvider
 import javax.inject.Singleton
 
 @Module

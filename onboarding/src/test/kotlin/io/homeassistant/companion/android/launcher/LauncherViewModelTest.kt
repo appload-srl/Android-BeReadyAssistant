@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.launcher
+package it.bereadysoftware.assistantlauncher
 
 import androidx.work.OneTimeWorkRequest
 import androidx.work.WorkManager
@@ -7,16 +7,16 @@ import io.mockk.coVerify
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.verify
-import it.bereadysoftware.assistant.android.common.data.authentication.SessionState
-import it.bereadysoftware.assistant.android.common.data.network.NetworkState
-import it.bereadysoftware.assistant.android.common.data.network.NetworkStatusMonitor
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.database.server.Server
-import it.bereadysoftware.assistant.android.database.server.ServerConnectionInfo
-import it.bereadysoftware.assistant.android.database.server.ServerSessionInfo
-import it.bereadysoftware.assistant.android.database.server.ServerUserInfo
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.common.data.authentication.SessionState
+import it.bereadysoftware.assistant.common.data.network.NetworkState
+import it.bereadysoftware.assistant.common.data.network.NetworkStatusMonitor
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.database.server.Server
+import it.bereadysoftware.assistant.database.server.ServerConnectionInfo
+import it.bereadysoftware.assistant.database.server.ServerSessionInfo
+import it.bereadysoftware.assistant.database.server.ServerUserInfo
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit5Extension
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.test.advanceUntilIdle

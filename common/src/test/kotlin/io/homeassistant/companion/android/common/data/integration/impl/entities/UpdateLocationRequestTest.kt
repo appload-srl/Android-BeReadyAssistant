@@ -1,6 +1,6 @@
-package it.bereadysoftware.assistant.android.common.data.integration.impl.entities
+package it.bereadysoftware.assistant.common.data.integration.impl.entities
 
-import it.bereadysoftware.assistant.android.common.util.kotlinJsonMapper
+import it.bereadysoftware.assistant.common.util.kotlinJsonMapper
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 

@@ -1,11 +1,11 @@
-package it.bereadysoftware.assistant.android.onboarding.manualserver.navigation
+package it.bereadysoftware.assistant.onboarding.manualserver.navigation
 
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavOptions
 import androidx.navigation.compose.composable
-import it.bereadysoftware.assistant.android.onboarding.manualserver.ManualServerScreen
+import it.bereadysoftware.assistant.onboarding.manualserver.ManualServerScreen
 import java.net.URL
 import kotlinx.serialization.Serializable
 

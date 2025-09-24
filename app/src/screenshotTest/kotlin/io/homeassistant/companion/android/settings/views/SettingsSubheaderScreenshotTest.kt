@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.settings.views
+package it.bereadysoftware.assistantsettings.views
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.width
@@ -8,6 +8,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.android.tools.screenshot.PreviewTest
+import it.bereadysoftware.assistant.settings.views.SettingsSubheader
+import it.bereadysoftware.assistant.settings.views.SettingsSubheaderDefaults
 
 class SettingsSubheaderScreenshotTest {
 

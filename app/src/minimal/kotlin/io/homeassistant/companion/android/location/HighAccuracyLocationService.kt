@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.location
+package it.bereadysoftware.assistantlocation
 
 import android.content.Context
 import android.location.Location

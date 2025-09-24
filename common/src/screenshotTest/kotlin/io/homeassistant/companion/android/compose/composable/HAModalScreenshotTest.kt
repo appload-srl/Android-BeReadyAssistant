@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalMaterial3Api::class)
 
-package it.bereadysoftware.assistant.android.compose.composable
+package it.bereadysoftware.assistantcompose.composable
 
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.SheetState
@@ -13,9 +13,9 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.Density
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.composable.HAModalBottomSheet
-import it.bereadysoftware.assistant.android.common.compose.theme.HATextStyle
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.common.compose.composable.HAModalBottomSheet
+import it.bereadysoftware.assistant.common.compose.theme.HATextStyle
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
 
 class HAModalScreenshotTest {
 

@@ -28,7 +28,7 @@ class NamedAnnotationDetectorTest {
 
     private val customQualifierStub = kotlin(
         """
-        package it.bereadysoftware.assistant.android.di.qualifiers
+        package it.bereadysoftware.assistant.di.qualifiers
 
         import javax.inject.Qualifier
 
@@ -62,7 +62,7 @@ class NamedAnnotationDetectorTest {
                 namedAnnotationStub,
                 kotlin(
                     """
-                    package it.bereadysoftware.assistant.android.data
+                    package it.bereadysoftware.assistantdata
 
                     import javax.inject.Inject
                     import javax.inject.Named
@@ -94,10 +94,10 @@ class NamedAnnotationDetectorTest {
                 customQualifierStub,
                 kotlin(
                     """
-                    package it.bereadysoftware.assistant.android.data
+                    package it.bereadysoftware.assistantdata
 
                     import javax.inject.Inject
-                    import it.bereadysoftware.assistant.android.di.qualifiers.MyCustomQualifier
+                    import it.bereadysoftware.assistant.di.qualifiers.MyCustomQualifier
 
                     class MyRepository @Inject constructor(
                         @MyCustomQualifier private val serverUrl: String

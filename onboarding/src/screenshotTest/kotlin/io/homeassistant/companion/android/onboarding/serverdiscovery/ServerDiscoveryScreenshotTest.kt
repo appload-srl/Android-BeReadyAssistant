@@ -1,10 +1,15 @@
-package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.onboarding.serverdiscovery
 
 import androidx.compose.runtime.Composable
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
-import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
-import it.bereadysoftware.assistant.android.compose.HAPreviews
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.compose.HAPreviews
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.NoServerFound
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscovered
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServerDiscoveryScreen
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.ServersDiscovered
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.Started
 import java.net.URL
 
 class ServerDiscoveryScreenshotTest {

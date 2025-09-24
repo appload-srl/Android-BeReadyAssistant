@@ -1,7 +1,7 @@
 
 import com.android.compose.screenshot.gradle.ScreenshotTestOptions
-import it.bereadysoftware.assistant.android.androidConfig
-import it.bereadysoftware.assistant.android.getPluginId
+import it.bereadysoftware.assistant.androidConfig
+import it.bereadysoftware.assistant.getPluginId
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.apply

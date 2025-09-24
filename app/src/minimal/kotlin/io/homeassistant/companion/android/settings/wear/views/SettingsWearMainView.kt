@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.settings.wear.views
+package it.bereadysoftware.assistantsettings.wear.views
 
 import android.content.Context
 import android.content.Intent

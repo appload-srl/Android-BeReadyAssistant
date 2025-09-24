@@ -1,16 +1,16 @@
 @file:OptIn(ExperimentalTime::class)
 
-package it.bereadysoftware.assistant.android.data
+package it.bereadysoftware.assistantdata
 
 import android.content.Context
 import io.mockk.every
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.CAPABILITY_DNS_VIA_MOBILE
-import it.bereadysoftware.assistant.android.common.util.WearDataMessages.DnsLookup.encodeDNSResult
-import it.bereadysoftware.assistant.android.fakes.FakeCapabilityClient
-import it.bereadysoftware.assistant.android.fakes.FakeClock
-import it.bereadysoftware.assistant.android.fakes.FakeDns
-import it.bereadysoftware.assistant.android.fakes.FakeMessageClient
+import it.bereadysoftware.assistant.common.util.WearDataMessages.DnsLookup.CAPABILITY_DNS_VIA_MOBILE
+import it.bereadysoftware.assistant.common.util.WearDataMessages.DnsLookup.encodeDNSResult
+import it.bereadysoftware.assistantfakes.FakeCapabilityClient
+import it.bereadysoftware.assistantfakes.FakeClock
+import it.bereadysoftware.assistantfakes.FakeDns
+import it.bereadysoftware.assistantfakes.FakeMessageClient
 import java.net.InetAddress
 import java.net.UnknownHostException
 import kotlin.time.Duration.Companion.seconds

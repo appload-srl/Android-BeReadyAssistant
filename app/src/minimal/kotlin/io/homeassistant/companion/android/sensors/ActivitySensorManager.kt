@@ -1,10 +1,10 @@
-package it.bereadysoftware.assistant.android.sensors
+package it.bereadysoftware.assistantsensors
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.sensors.SensorManager
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.sensors.SensorManager
 
 class ActivitySensorManager :
     BroadcastReceiver(),

@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.compose
+package it.bereadysoftware.assistantcompose
 
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.test.assertIsDisplayed
@@ -13,14 +13,15 @@ import androidx.navigation.testing.TestNavHostController
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
-import it.bereadysoftware.assistant.android.HAStartDestinationRoute
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.frontend.navigation.FrontendRoute
-import it.bereadysoftware.assistant.android.onboarding.OnboardingRoute
-import it.bereadysoftware.assistant.android.onboarding.R
-import it.bereadysoftware.assistant.android.onboarding.welcome.navigation.WelcomeRoute
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.stringResource
+import it.bereadysoftware.assistant.HAStartDestinationRoute
+import it.bereadysoftware.assistant.compose.HAApp
+import it.bereadysoftware.assistant.onboarding.OnboardingRoute
+import it.bereadysoftware.assistant.onboarding.R
+import it.bereadysoftware.assistant.onboarding.welcome.navigation.WelcomeRoute
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.stringResource
+import it.bereadysoftware.assistantHiltComponentActivity
+import it.bereadysoftware.assistantfrontend.navigation.FrontendRoute
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test

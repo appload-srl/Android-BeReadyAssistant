@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.common.data.websocket.impl.entities
+package it.bereadysoftware.assistant.common.data.websocket.impl.entities
 
 import kotlinx.serialization.Serializable
 

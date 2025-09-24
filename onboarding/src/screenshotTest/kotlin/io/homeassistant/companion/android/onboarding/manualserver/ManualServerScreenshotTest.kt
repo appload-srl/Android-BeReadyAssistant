@@ -1,9 +1,9 @@
-package it.bereadysoftware.assistant.android.onboarding.manualserver
+package it.bereadysoftware.assistant.onboarding.manualserver
 
 import androidx.compose.runtime.Composable
 import com.android.tools.screenshot.PreviewTest
-import it.bereadysoftware.assistant.android.common.compose.theme.HAThemeForPreview
-import it.bereadysoftware.assistant.android.compose.HAPreviews
+import it.bereadysoftware.assistant.common.compose.theme.HAThemeForPreview
+import it.bereadysoftware.assistant.compose.HAPreviews
 
 class ManualServerScreenshotTest {
 

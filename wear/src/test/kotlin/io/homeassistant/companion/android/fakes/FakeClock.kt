@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalTime::class)
 
-package it.bereadysoftware.assistant.android.fakes
+package it.bereadysoftware.assistantfakes
 
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime

@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.nameyourdevice
+package it.bereadysoftware.assistant.onboarding.nameyourdevice
 
 import app.cash.turbine.test
 import app.cash.turbine.turbineScope
@@ -7,18 +7,20 @@ import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.just
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.data.authentication.AuthenticationRepository
-import it.bereadysoftware.assistant.android.common.data.integration.DeviceRegistration
-import it.bereadysoftware.assistant.android.common.data.integration.IntegrationRepository
-import it.bereadysoftware.assistant.android.common.data.servers.ServerManager
-import it.bereadysoftware.assistant.android.common.util.AppVersion
-import it.bereadysoftware.assistant.android.common.util.AppVersionProvider
-import it.bereadysoftware.assistant.android.common.util.MessagingToken
-import it.bereadysoftware.assistant.android.common.util.MessagingTokenProvider
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation.NameYourDeviceRoute
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.data.authentication.AuthenticationRepository
+import it.bereadysoftware.assistant.common.data.integration.DeviceRegistration
+import it.bereadysoftware.assistant.common.data.integration.IntegrationRepository
+import it.bereadysoftware.assistant.common.data.servers.ServerManager
+import it.bereadysoftware.assistant.common.util.AppVersion
+import it.bereadysoftware.assistant.common.util.AppVersionProvider
+import it.bereadysoftware.assistant.common.util.MessagingToken
+import it.bereadysoftware.assistant.common.util.MessagingTokenProvider
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceNavigationEvent
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceViewModel
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.navigation.NameYourDeviceRoute
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit5Extension
 import javax.net.ssl.SSLException
 import javax.net.ssl.SSLHandshakeException
 import kotlinx.coroutines.ExperimentalCoroutinesApi

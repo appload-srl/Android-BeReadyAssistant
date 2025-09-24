@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.serverdiscovery
+package it.bereadysoftware.assistant.onboarding.serverdiscovery
 
 import android.net.nsd.NsdManager
 import android.net.nsd.NsdServiceInfo
@@ -14,9 +14,14 @@ import io.mockk.just
 import io.mockk.mockk
 import io.mockk.slot
 import io.mockk.verify
-import it.bereadysoftware.assistant.android.common.data.HomeAssistantVersion
-import it.bereadysoftware.assistant.android.common.util.FailFast
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.common.data.HomeAssistantVersion
+import it.bereadysoftware.assistant.common.util.FailFast
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.DiscoveryFailedException
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.HomeAssistantInstance
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.HomeAssistantSearcherImpl
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.LOCK_TAG
+import it.bereadysoftware.assistant.onboarding.serverdiscovery.SERVICE_TYPE
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
 import java.net.URL
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals

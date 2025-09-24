@@ -6,10 +6,10 @@ plugins {
 }
 
 android {
-    namespace = "it.bereadysoftware.assistant.android.onboarding"
+    namespace = "it.bereadysoftware.assistant.onboarding"
 
     defaultConfig {
-        testInstrumentationRunner = "it.bereadysoftware.assistant.android.CustomTestRunner"
+        testInstrumentationRunner = "it.bereadysoftware.assistant.CustomTestRunner"
     }
     testOptions {
         // This is needed otherwise we are not able to run instrumentation test in :onboarding

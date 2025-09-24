@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.settings.wear
+package it.bereadysoftware.assistantsettings.wear
 
 import android.content.Context
 

@@ -7,7 +7,7 @@
         -->
         <activity
             android:theme="@android:style/Theme.Material.Light.NoActionBar"
-            android:name="it.bereadysoftware.assistant.android.HiltComponentActivity"
+            android:name="it.bereadysoftware.assistantHiltComponentActivity"
             />
     </application>
 

@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.connection
+package it.bereadysoftware.assistant.onboarding.connection
 
 import android.net.Uri
 import android.net.http.SslError
@@ -16,13 +16,15 @@ import app.cash.turbine.turbineScope
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.common.data.authentication.impl.AuthenticationService
-import it.bereadysoftware.assistant.android.common.data.keychain.KeyChainRepository
-import it.bereadysoftware.assistant.android.onboarding.R
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit5Extension
-import it.bereadysoftware.assistant.android.util.TLSWebViewClient
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.common.data.authentication.impl.AuthenticationService
+import it.bereadysoftware.assistant.common.data.keychain.KeyChainRepository
+import it.bereadysoftware.assistant.onboarding.R
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionNavigationEvent
+import it.bereadysoftware.assistant.onboarding.connection.ConnectionViewModel
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit5Extension
+import it.bereadysoftware.assistant.util.TLSWebViewClient
 import java.net.URL
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.advanceUntilIdle

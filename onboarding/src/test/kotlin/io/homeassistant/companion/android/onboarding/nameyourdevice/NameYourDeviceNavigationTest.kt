@@ -1,4 +1,4 @@
-package it.bereadysoftware.assistant.android.onboarding.nameyourdevice
+package it.bereadysoftware.assistant.onboarding.nameyourdevice
 
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import dagger.hilt.android.testing.HiltAndroidRule
@@ -6,11 +6,13 @@ import dagger.hilt.android.testing.HiltAndroidTest
 import dagger.hilt.android.testing.HiltTestApplication
 import io.mockk.every
 import io.mockk.mockk
-import it.bereadysoftware.assistant.android.HiltComponentActivity
-import it.bereadysoftware.assistant.android.common.R as commonR
-import it.bereadysoftware.assistant.android.onboarding.nameyourdevice.navigation.HandleNameYourDeviceNavigationEvents
-import it.bereadysoftware.assistant.android.testing.unit.ConsoleLogTree
-import it.bereadysoftware.assistant.android.testing.unit.MainDispatcherJUnit4Rule
+import it.bereadysoftware.assistant.common.R as commonR
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceNavigationEvent
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.NameYourDeviceViewModel
+import it.bereadysoftware.assistant.onboarding.nameyourdevice.navigation.HandleNameYourDeviceNavigationEvents
+import it.bereadysoftware.assistant.testing.unit.ConsoleLogTree
+import it.bereadysoftware.assistant.testing.unit.MainDispatcherJUnit4Rule
+import it.bereadysoftware.assistantHiltComponentActivity
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.test.runTest
 import org.junit.Before

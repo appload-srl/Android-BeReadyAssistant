@@ -1,3 +1,3 @@
-package it.bereadysoftware.assistant.android.common.util
+package it.bereadysoftware.assistant.common.util
 
 val DefaultFailFastHandler = LogOnlyFailFastHandler
