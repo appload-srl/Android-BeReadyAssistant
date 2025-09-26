@@ -44,8 +44,8 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
                     applicationId = APPLICATION_ID
                     targetSdk = libs.versions.androidSdk.target.get().toInt()
 
-                    versionName = project.version.toString()
-                    versionCode = System.getenv("VERSION_CODE")?.toIntOrNull() ?: 1
+                    versionName = "1.0.1" // project.version.toString()
+                    versionCode = 5 // System.getenv("VERSION_CODE")?.toIntOrNull() ?: 1
 
                     val noStrictMode = project.findProperty("noStrictMode")?.toString()?.ifEmpty { "true" }
                         ?.toBoolean() ?: false

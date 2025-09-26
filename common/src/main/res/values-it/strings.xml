@@ -1037,7 +1037,7 @@
     <string name="webview_error_SSL_NOTYETVALID">Il certificato di Be Ready Assistant non è ancora valido, controlla il certificato o le impostazioni di connessione.</string>
     <string name="webview_error_SSL_UNTRUSTED">L\'autorità del certificato di Be Ready Assistant non è attendibile, controlla il certificato o le impostazioni di connessione.</string>
     <string name="webview_error">Errore durante il caricamento di Be Ready Assistant, controlla le impostazioni di connessione e riprova. Verrà tentato un altro URL fornito premendo Aggiorna.</string>
-    <string name="welcome_hass_desc">Questa app si connette al tuo server Be Ready Assistant e consente di integrare dati su di te e sul tuo telefono.\n\nBe Ready Assistant è software di automazione domestica gratuito e open source, con attenzione al controllo locale e alla privacy.</string>
+    <string name="welcome_hass_desc">Questa app si connette al tuo server Be Ready Assistant e consente di integrare dati su di te e sul tuo telefono.\n\nBe Ready Assistant è un software di automazione domestica gratuito e open source, con attenzione al controllo locale e alla privacy.</string>
     <string name="welcome_hass">Benvenuto su Be Ready Assistant!</string>
     <string name="what_is_this_crash">Impossibile caricare la home page di Be Ready Assistant, hai un browser installato?</string>
     <string name="widget_attribute_separator_label">Separatore tra attributi:</string>
